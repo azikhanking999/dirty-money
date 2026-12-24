@@ -1,0 +1,143 @@
+{
+ "sku": "RC0003",
+ "handle": "rc0003",
+ "title": "Oversized Vertical Stripe Boxy Shirt",
+ "brand": "Dirty Money",
+ "category": "Denim",
+ "sub": "Denim",
+ "kind": "tee",
+ "price": 17,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtf"
+ ],
+ "material": "100 gsm",
+ "fit": "",
+ "base": "../catalog/RC0003/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 32.57,
+    "y": 31.14,
+    "w": 14.86,
+    "h": 34.43,
+    "widthIn": 6.1,
+    "heightIn": 14.2
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 32.57,
+    "y": 31.14,
+    "w": 34.14,
+    "h": 43.57,
+    "widthIn": 14.1,
+    "heightIn": 18.0
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 48.14,
+    "y": 32.14,
+    "w": 10.43,
+    "h": 10.43,
+    "widthIn": 4.3,
+    "heightIn": 4.3
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 41.43,
+    "y": 32.14,
+    "w": 10.43,
+    "h": 10.43,
+    "widthIn": 4.3,
+    "heightIn": 4.3
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "ApricotWhite",
+   "name": "Apricot White",
+   "hex": "#ded7d3",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/ApricotWhite-front.jpg",
+   "images": {
+    "front": "img/ApricotWhite-front.jpg",
+    "back": "img/ApricotWhite-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Blue",
+   "name": "Blue",
+   "hex": "#8cade2",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/Blue-front.jpg",
+   "images": {
+    "front": "img/Blue-front.jpg",
+    "back": "img/Blue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

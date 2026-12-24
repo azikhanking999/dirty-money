@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dirty Money</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shop.css">
+<link rel="stylesheet" href="nav.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<nav id="nav"></nav>
+<header class="cathead"><span class="up">Custom Studio</span><h1 id="title"></h1><div class="rule" style="margin:14px 0 0"></div></header>
+<section><p class="up" style="margin:0 0 20px;padding:0 var(--pad)">Your artwork on our garments, from a single piece. Any two pieces, $10 off.</p>
+<div class="tools up">
+  <label class="find"><span>Search</span><input type="search" id="q" placeholder="Name or code" autocomplete="off"></label>
+  <label style="display:none"><input type="checkbox" id="st"> Studio ready</label>
+  <label class="sort"><span>Weight</span><select id="w"><option value="">Any weight</option></select></label>
+  <label class="sort"><span>Sort</span><select id="sort"><option value="">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="heavy">Heaviest first</option><option value="name">Name</option></select></label>
+  <span id="count" aria-live="polite"></span>
+</div>
+<div class="grid" id="grid"></div><p class="more"><button class="btn" id="more">Show more</button></p></section>
+<footer id="foot"></footer>
+<script src="prices.js"></script>
+<script src="shop.js"></script>
+<script src="items.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const cat = CUSTOM_CATS.find(c => c[0] === new URLSearchParams(location.search).get("c"));
+document.title = (cat ? cat[1] + " | " : "") + "Custom Studio | Dirty Money";
+chrome("custom", cat ? cat[0] : "");
+$("title").textContent = cat ? cat[1] : "Custom Studio";
+/* items the studio can design first, then bestsellers */
+const rank = i => (STUDIO[i.k.toLowerCase()] ? 4 : 0) + (i.best ? 1 : 0);
+const all = TS_ITEMS.filter(i => !cat || customCat(i) === cat[0]).sort((a, b) => rank(b) - rank(a));
+let list = all, shown = 0;
+function more(){ $("grid").insertAdjacentHTML("beforeend", list.slice(shown, shown + 48).map(tsCard).join("")); shown = Math.min(shown + 48, list.length); $("more").hidden = shown >= list.length; $("count").textContent = list.length ? "Showing " + shown + " of " + list.length + " garments" : "Nothing matches. Try another word."; reveal(); }
+function reset(){
+  const q = $("q").value.trim().toLowerCase(), sort = $("sort").value, band = WEIGHTS.find(x => x[0] === $("w").value);
+  list = all.filter(i => (!band || (+i.gsm >= band[2] && +i.gsm <= band[3])) && (!$("st").checked || STUDIO[i.k.toLowerCase()]) && (!q || (i.n + " " + i.k).toLowerCase().includes(q)));
+  if (sort === "low") list = [...list].sort((a, b) => (a.p || 1e9) - (b.p || 1e9));
+  if (sort === "high") list = [...list].sort((a, b) => (b.p || 0) - (a.p || 0));
+  if (sort === "heavy") list = [...list].sort((a, b) => (+b.gsm || 0) - (+a.gsm || 0));
+  if (sort === "name") list = [...list].sort((a, b) => a.n.localeCompare(b.n));
+  shown = 0; $("grid").innerHTML = ""; more();
+}
+const asked = new URLSearchParams(location.search);
+$("q").value = asked.get("q") || "";
+$("w").insertAdjacentHTML("beforeend", WEIGHTS.map(x => `<option value="${x[0]}">${x[1]}, ${x[2] ? x[2] + (x[3] > 900 ? " gsm and up" : " to " + x[3] + " gsm") : "under " + (x[3] + 1) + " gsm"}</option>`).join("")); $("w").value = WEIGHTS.some(x => x[0] === asked.get("w")) ? asked.get("w") : "";
+$("more").onclick = more; $("st").onchange = $("sort").onchange = $("w").onchange = reset; $("q").oninput = reset; reset();
+</script>
+</body>
+</html>

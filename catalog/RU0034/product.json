@@ -1,0 +1,161 @@
+{
+ "sku": "RU0034",
+ "handle": "ru0034",
+ "title": "Classic Loose Boxy Tee",
+ "brand": "Dirty Money",
+ "category": "T-Shirts",
+ "sub": "T-Shirts",
+ "kind": "tee",
+ "price": 19,
+ "min": 1,
+ "sizes": [
+  "XS",
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL",
+  "3XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "230 gsm",
+ "fit": "",
+ "base": "../catalog/RU0034/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 33.29,
+    "y": 30.0,
+    "w": 32.86,
+    "h": 43.14,
+    "widthIn": 12.8,
+    "heightIn": 16.8
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 32.57,
+    "y": 30.0,
+    "w": 34.29,
+    "h": 45.0,
+    "widthIn": 14.1,
+    "heightIn": 18.5
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 46.0,
+    "y": 31.29,
+    "w": 15.43,
+    "h": 15.43,
+    "widthIn": 3.8,
+    "heightIn": 3.8
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 38.57,
+    "y": 31.29,
+    "w": 15.43,
+    "h": 15.43,
+    "widthIn": 3.8,
+    "heightIn": 3.8
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#06080b",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "White",
+   "name": "White",
+   "hex": "#f1f1f5",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/White-front.jpg",
+   "images": {
+    "front": "img/White-front.jpg",
+    "back": "img/White-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Apricot",
+   "name": "Apricot",
+   "hex": "#f7ecc8",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/Apricot-front.jpg",
+   "images": {
+    "front": "img/Apricot-front.jpg",
+    "back": "img/Apricot-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

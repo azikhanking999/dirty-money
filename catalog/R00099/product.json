@@ -1,0 +1,131 @@
+{
+ "sku": "R00099",
+ "handle": "r00099",
+ "title": "Acid Wash Oversize Long Sleeve T-Shirt",
+ "brand": "Dirty Money",
+ "category": "T-Shirts",
+ "sub": "T-Shirts",
+ "kind": "tee",
+ "price": 24,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "250 gsm",
+ "fit": "",
+ "base": "../catalog/R00099/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 35.0,
+    "y": 27.86,
+    "w": 29.86,
+    "h": 39.29,
+    "widthIn": 14.8,
+    "heightIn": 19.4
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 35.0,
+    "y": 27.86,
+    "w": 30.14,
+    "h": 39.71,
+    "widthIn": 14.8,
+    "heightIn": 19.5
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 53.14,
+    "y": 34.0,
+    "w": 9.29,
+    "h": 51.71,
+    "widthIn": 2.7,
+    "heightIn": 15.1
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 40.71,
+    "y": 34.0,
+    "w": 9.29,
+    "h": 51.71,
+    "widthIn": 2.7,
+    "heightIn": 15.1
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "BlackBeauty",
+   "name": "Black Beauty",
+   "hex": "#030303",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/BlackBeauty-front.jpg",
+   "images": {
+    "front": "img/BlackBeauty-front.jpg",
+    "back": "img/BlackBeauty-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

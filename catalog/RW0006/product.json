@@ -1,0 +1,124 @@
+{
+ "sku": "RW0006",
+ "handle": "rw0006",
+ "title": "Contrast Striped Lapel Collar Sweatshirt",
+ "brand": "Dirty Money",
+ "category": "Sweatshirts",
+ "sub": "Sweatshirts",
+ "kind": "tee",
+ "price": 39,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "380 gsm",
+ "fit": "",
+ "base": "../catalog/RW0006/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 34.0,
+    "y": 29.71,
+    "w": 30.0,
+    "h": 42.14,
+    "widthIn": 12.8,
+    "heightIn": 18.0
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 34.0,
+    "y": 29.71,
+    "w": 30.0,
+    "h": 42.14,
+    "widthIn": 12.8,
+    "heightIn": 18.0
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#181a1e",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg"
+   }
+  },
+  {
+   "code": "White",
+   "name": "White",
+   "hex": "#e8ecee",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/White-front.jpg",
+   "images": {
+    "front": "img/White-front.jpg",
+    "back": "img/White-back.jpg"
+   }
+  },
+  {
+   "code": "RoyalBlue",
+   "name": "Royal Blue",
+   "hex": "#393b4b",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/RoyalBlue-front.jpg",
+   "images": {
+    "front": "img/RoyalBlue-front.jpg",
+    "back": "img/RoyalBlue-back.jpg"
+   }
+  },
+  {
+   "code": "Red",
+   "name": "Red",
+   "hex": "#b52928",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Red-front.jpg",
+   "images": {
+    "front": "img/Red-front.jpg",
+    "back": "img/Red-back.jpg"
+   }
+  }
+ ]
+}

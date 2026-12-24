@@ -1,0 +1,157 @@
+{
+ "sku": "R00368",
+ "handle": "r00368",
+ "title": "Fleeced Crewneck",
+ "brand": "Dirty Money",
+ "category": "Hoodies & Sweatshirts",
+ "sub": "Sweatshirts",
+ "kind": "tee",
+ "price": 34,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtf"
+ ],
+ "material": "350 gsm",
+ "fit": "Oversized",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "base": "../catalog/R00368/",
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 34.86,
+    "y": 29.29,
+    "w": 29.86,
+    "h": 39.29,
+    "widthIn": 13.2,
+    "heightIn": 17.4
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 34.71,
+    "y": 29.29,
+    "w": 30.0,
+    "h": 40.14,
+    "widthIn": 13.7,
+    "heightIn": 18.4
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 50.57,
+    "y": 35.14,
+    "w": 10.43,
+    "h": 50.71,
+    "widthIn": 2.7,
+    "heightIn": 13.3
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 44.86,
+    "y": 35.14,
+    "w": 10.43,
+    "h": 50.71,
+    "widthIn": 2.7,
+    "heightIn": 13.3
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#000000",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "OatGray",
+   "name": "Oat Gray",
+   "hex": "#ede9dd",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/OatGray-front.jpg",
+   "images": {
+    "front": "img/OatGray-front.jpg",
+    "back": "img/OatGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "FlowerGray",
+   "name": "Flower Gray",
+   "hex": "#b8b5ba",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/FlowerGray-front.jpg",
+   "images": {
+    "front": "img/FlowerGray-front.jpg",
+    "back": "img/FlowerGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ],
+ "printMethods": [
+  "DTF"
+ ],
+ "chest": false
+}

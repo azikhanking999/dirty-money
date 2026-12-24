@@ -1,0 +1,376 @@
+{
+ "items": [
+  {
+   "sku": "PL0004",
+   "title": "Contrast Collar Short-Sleeve Polo Shirt",
+   "price": 23,
+   "gsm": "240 gsm"
+  },
+  {
+   "sku": "R00037",
+   "title": "Snow Washed Oversized Cotton T-Shirt",
+   "price": 18,
+   "gsm": "250 gsm"
+  },
+  {
+   "sku": "R00099",
+   "title": "Acid Wash Oversize Long Sleeve T-Shirt",
+   "price": 24,
+   "gsm": "250 gsm"
+  },
+  {
+   "sku": "R00104",
+   "title": "Snow Washed Loose Cotton Hoodie",
+   "price": 48,
+   "gsm": "420 gsm"
+  },
+  {
+   "sku": "R00108",
+   "title": "Enzyme Washed T-Shirt",
+   "price": 18,
+   "gsm": "250 gsm"
+  },
+  {
+   "sku": "R00131",
+   "title": "Streetwear Loose Drop Shoulder T-Shirt",
+   "price": 10,
+   "gsm": "190 gsm"
+  },
+  {
+   "sku": "R00134",
+   "title": "Vintage Washed Hand-Frayed T-Shirt",
+   "price": 22,
+   "gsm": "260 gsm"
+  },
+  {
+   "sku": "R00227",
+   "title": "Heavyweight Earth Tone T-Shirt",
+   "price": 19,
+   "gsm": "305 gsm"
+  },
+  {
+   "sku": "R00281",
+   "title": "Oversized Unisex Long Sleeve T-Shirt",
+   "price": 26,
+   "gsm": "305 gsm"
+  },
+  {
+   "sku": "R00285",
+   "title": "Vintage Washed Frayed Fleece Hoodie",
+   "price": 40,
+   "gsm": "360 gsm"
+  },
+  {
+   "sku": "R00286",
+   "title": "Oversize Fleeced Hoodie",
+   "price": 34,
+   "gsm": "350 gsm"
+  },
+  {
+   "sku": "R00330",
+   "title": "Unisex Pure Cotton T-Shirt",
+   "price": 13,
+   "gsm": "230 gsm"
+  },
+  {
+   "sku": "R00331",
+   "title": "Heavyweight Loose Fit T-Shirt",
+   "price": 19,
+   "gsm": "275 gsm"
+  },
+  {
+   "sku": "R00338",
+   "title": "Heavyweight Snow Washed T-Shirt",
+   "price": 23,
+   "gsm": "285 gsm"
+  },
+  {
+   "sku": "R00363",
+   "title": "Unisex Solid Color Fleece Straight Leg Pants",
+   "price": 33,
+   "gsm": "360 gsm"
+  },
+  {
+   "sku": "R00367",
+   "title": "Vintage Washed Long Sleeve T-Shirt",
+   "price": 30,
+   "gsm": "310 gsm"
+  },
+  {
+   "sku": "R00368",
+   "title": "Fleeced Sweatshirt",
+   "price": 34,
+   "gsm": "350 gsm"
+  },
+  {
+   "sku": "RB0003",
+   "title": "French Terry Boxy Tank Top",
+   "price": 24,
+   "gsm": "340 gsm"
+  },
+  {
+   "sku": "RC0003",
+   "title": "Oversized Vertical Stripe Boxy Shirt",
+   "price": 17,
+   "gsm": "100 gsm"
+  },
+  {
+   "sku": "RG0001",
+   "title": "Essential Heavyweight Cotton T-Shirt",
+   "price": 24,
+   "gsm": "330 gsm"
+  },
+  {
+   "sku": "RK0034",
+   "title": "Essential Straight-Leg Sweatpants",
+   "price": 31,
+   "gsm": "320 gsm"
+  },
+  {
+   "sku": "RQ0023",
+   "title": "Essential Oversized Fleece Boxy Hoodie",
+   "price": 42,
+   "gsm": "345 gsm"
+  },
+  {
+   "sku": "RT0015",
+   "title": "Textured Waffle Washed Boxy T-Shirt",
+   "price": 24,
+   "gsm": "250 gsm"
+  },
+  {
+   "sku": "RT0018",
+   "title": "Contrast Piped Panel T-Shirt",
+   "price": 30,
+   "gsm": "240 gsm"
+  },
+  {
+   "sku": "RT0022",
+   "title": "Heavyweight Vintage Washed Frayed T-Shirt",
+   "price": 33,
+   "gsm": "430 gsm"
+  },
+  {
+   "sku": "RT0030",
+   "title": "Essential Cotton T-Shirt",
+   "price": 12,
+   "gsm": "220 gsm"
+  },
+  {
+   "sku": "RT0033",
+   "title": "Snow Washed Raw-Hem T-Shirt",
+   "price": 24,
+   "gsm": "270 gsm"
+  },
+  {
+   "sku": "RT0034",
+   "title": "Essential Heavyweight Cotton T-Shirt",
+   "price": 19,
+   "gsm": "330 gsm"
+  },
+  {
+   "sku": "RT0063",
+   "title": "Essential Cotton T-Shirt",
+   "price": 12,
+   "gsm": "260 gsm"
+  },
+  {
+   "sku": "RT0071",
+   "title": "Essential Cotton Boxy T-Shirt",
+   "price": 17,
+   "gsm": "255 gsm"
+  },
+  {
+   "sku": "RT0076",
+   "title": "Mineral Wash Boxy Cotton T-Shirt",
+   "price": 19,
+   "gsm": "275 gsm"
+  },
+  {
+   "sku": "RT0078",
+   "title": "Vintage Wash Cotton T-Shirt",
+   "price": 17,
+   "gsm": "230 gsm"
+  },
+  {
+   "sku": "RT0080",
+   "title": "Boxy Oversized T-Shirt",
+   "price": 29,
+   "gsm": "400 gsm"
+  },
+  {
+   "sku": "RT0086",
+   "title": "Unisex Oversized T-Shirt",
+   "price": 15,
+   "gsm": "300 gsm"
+  },
+  {
+   "sku": "RU0001",
+   "title": "Unisex Seamless Cotton T-Shirt",
+   "price": 7,
+   "gsm": "200 gsm"
+  },
+  {
+   "sku": "RU0002",
+   "title": "Unisex Seamless T-Shirt",
+   "price": 10,
+   "gsm": "230 gsm"
+  },
+  {
+   "sku": "RU0003",
+   "title": "Drop Shoulder Cotton T-Shirt",
+   "price": 12,
+   "gsm": "250 gsm"
+  },
+  {
+   "sku": "RU0006",
+   "title": "Men's Sleeveless Cotton Tank Top",
+   "price": 9,
+   "gsm": "230 gsm"
+  },
+  {
+   "sku": "RU0007",
+   "title": "Baby Tee Seamless T-Shirt - 200 GSM",
+   "price": 7,
+   "gsm": "200 gsm"
+  },
+  {
+   "sku": "RU0008",
+   "title": "Unisex Oversized Cotton T-Shirt",
+   "price": 15,
+   "gsm": "250 gsm"
+  },
+  {
+   "sku": "RU0014",
+   "title": "Heavyweight Drop Shoulder Cotton T-Shirt",
+   "price": 15,
+   "gsm": "300 gsm"
+  },
+  {
+   "sku": "RU0025",
+   "title": "Snow Washed Heavyweight Oversize T-Shirt",
+   "price": 23,
+   "gsm": "300 gsm"
+  },
+  {
+   "sku": "RU0034",
+   "title": "Classic Loose Boxy Tee",
+   "price": 19,
+   "gsm": "230 gsm"
+  },
+  {
+   "sku": "RU0035",
+   "title": "Classic Frayed Boxy Tee",
+   "price": 23,
+   "gsm": "250 gsm"
+  },
+  {
+   "sku": "RU0064",
+   "title": "Snow Washed Oversized Sweatshirt",
+   "price": 36,
+   "gsm": "360 gsm"
+  },
+  {
+   "sku": "RU0066",
+   "title": "Heavyweight Sunfade Oversized Hoodie",
+   "price": 50,
+   "gsm": "400 gsm"
+  },
+  {
+   "sku": "RU0092",
+   "title": "Snow Washed Tank Top",
+   "price": 17,
+   "gsm": "235 gsm"
+  },
+  {
+   "sku": "RU0094",
+   "title": "Snow Washed Crop Top",
+   "price": 17,
+   "gsm": "235 gsm"
+  },
+  {
+   "sku": "RU0118",
+   "title": "Fleeced Boxy Hoodie",
+   "price": 41,
+   "gsm": "350 gsm"
+  },
+  {
+   "sku": "RW0006",
+   "title": "Contrast Striped Lapel Collar Sweatshirt",
+   "price": 39,
+   "gsm": "380 gsm"
+  },
+  {
+   "sku": "RW0015",
+   "title": "Mineral Wash Frayed-Hem Hoodie",
+   "price": 52,
+   "gsm": "340 gsm"
+  },
+  {
+   "sku": "RW0016",
+   "title": "Essential Heavyweight Hoodie",
+   "price": 47,
+   "gsm": "430 gsm"
+  },
+  {
+   "sku": "RW0041",
+   "title": "Essential Oversized Boxy Fit Fleece Hoodie",
+   "price": 36,
+   "gsm": "345 gsm"
+  },
+  {
+   "sku": "RW0046",
+   "title": "Snow Wash Fleece Oversize Hoodie",
+   "price": 47,
+   "gsm": "355 gsm"
+  },
+  {
+   "sku": "RW0055",
+   "title": "Essential Heavyweight Drop-Shoulder Hoodie",
+   "price": 36,
+   "gsm": "380 gsm"
+  },
+  {
+   "sku": "RW0063",
+   "title": "Quarter-Zip Drop Shoulder Sweatshirt",
+   "price": 34,
+   "gsm": "320 gsm"
+  },
+  {
+   "sku": "RW0066",
+   "title": "Essential Boxy Heavyweight Drop-Shoulder Hoodie",
+   "price": 45,
+   "gsm": "430 gsm"
+  },
+  {
+   "sku": "UT0042",
+   "title": "Mineral Wash Waffle Knit T-Shirt",
+   "price": 27,
+   "gsm": "340 gsm"
+  },
+  {
+   "sku": "UT0049",
+   "title": "Unisex Waffle Raw Edge T-Shirt",
+   "price": 26,
+   "gsm": "220 gsm"
+  },
+  {
+   "sku": "WK0004",
+   "title": "Essential Fleece Drawstring Sweatshorts",
+   "price": 23,
+   "gsm": "350 gsm"
+  },
+  {
+   "sku": "WT0050",
+   "title": "Essential Bodycon Crewneck T-Shirt",
+   "price": 12,
+   "gsm": "260 gsm"
+  },
+  {
+   "sku": "WW0004",
+   "title": "Essential Fleece Mock-Neck Crew Sweatshirt",
+   "price": 33,
+   "gsm": "350 gsm"
+  }
+ ]
+}

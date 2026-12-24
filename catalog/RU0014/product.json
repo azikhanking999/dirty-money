@@ -1,0 +1,229 @@
+{
+ "sku": "RU0014",
+ "handle": "ru0014",
+ "title": "Heavyweight Drop Shoulder Cotton T-Shirt",
+ "brand": "Dirty Money",
+ "category": "T-Shirts",
+ "sub": "T-Shirts",
+ "kind": "tee",
+ "price": 15,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "300 gsm",
+ "fit": "",
+ "base": "../catalog/RU0014/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 32.14,
+    "y": 25.71,
+    "w": 35.0,
+    "h": 46.0,
+    "widthIn": 15.1,
+    "heightIn": 19.8
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 32.0,
+    "y": 25.71,
+    "w": 35.0,
+    "h": 46.0,
+    "widthIn": 15.1,
+    "heightIn": 19.8
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 45.14,
+    "y": 29.43,
+    "w": 17.29,
+    "h": 17.29,
+    "widthIn": 4.5,
+    "heightIn": 4.5
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 37.57,
+    "y": 29.43,
+    "w": 17.29,
+    "h": 17.29,
+    "widthIn": 4.5,
+    "heightIn": 4.5
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "ClasicBlack",
+   "name": "Clasic Black",
+   "hex": "#141414",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/ClasicBlack-front.jpg",
+   "images": {
+    "front": "img/ClasicBlack-front.jpg",
+    "back": "img/ClasicBlack-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LucentWhite",
+   "name": "Lucent White",
+   "hex": "#f3f4f5",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/LucentWhite-front.jpg",
+   "images": {
+    "front": "img/LucentWhite-front.jpg",
+    "back": "img/LucentWhite-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LightGray",
+   "name": "Light Gray",
+   "hex": "#d9dee1",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/LightGray-front.jpg",
+   "images": {
+    "front": "img/LightGray-front.jpg",
+    "back": "img/LightGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "MilkApricot",
+   "name": "Milk Apricot",
+   "hex": "#dedbc9",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/MilkApricot-front.jpg",
+   "images": {
+    "front": "img/MilkApricot-front.jpg",
+    "back": "img/MilkApricot-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LightBlue",
+   "name": "Light Blue",
+   "hex": "#b5def6",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/LightBlue-front.jpg",
+   "images": {
+    "front": "img/LightBlue-front.jpg",
+    "back": "img/LightBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LightPurple",
+   "name": "Light Purple",
+   "hex": "#a7a4c0",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/LightPurple-front.jpg",
+   "images": {
+    "front": "img/LightPurple-front.jpg",
+    "back": "img/LightPurple-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "CherryBlossomPink",
+   "name": "Cherry Blossom Pink",
+   "hex": "#f3c3e0",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/CherryBlossomPink-front.jpg",
+   "images": {
+    "front": "img/CherryBlossomPink-front.jpg",
+    "back": "img/CherryBlossomPink-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Navy",
+   "name": "Navy",
+   "hex": "#0e182b",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Navy-front.jpg",
+   "images": {
+    "front": "img/Navy-front.jpg",
+    "back": "img/Navy-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

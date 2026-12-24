@@ -1,0 +1,113 @@
+{
+ "sku": "RU0006",
+ "handle": "ru0006",
+ "title": "Men's Sleeveless Cotton Tank Top",
+ "brand": "Dirty Money",
+ "category": "Denim",
+ "sub": "Denim",
+ "kind": "tee",
+ "price": 9,
+ "min": 1,
+ "sizes": [
+  "M",
+  "L",
+  "XL",
+  "2XL",
+  "3XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "230 gsm",
+ "fit": "",
+ "base": "../catalog/RU0006/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 33.14,
+    "y": 22.29,
+    "w": 37.14,
+    "h": 54.29,
+    "widthIn": 13.3,
+    "heightIn": 19.4
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 31.86,
+    "y": 22.29,
+    "w": 39.71,
+    "h": 56.86,
+    "widthIn": 13.5,
+    "heightIn": 19.4
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#191a1e",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg"
+   }
+  },
+  {
+   "code": "White",
+   "name": "White",
+   "hex": "#f9f9fb",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/White-front.jpg",
+   "images": {
+    "front": "img/White-front.jpg",
+    "back": "img/White-back.jpg"
+   }
+  },
+  {
+   "code": "MediumGrey",
+   "name": "Medium Grey",
+   "hex": "#454448",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/MediumGrey-front.jpg",
+   "images": {
+    "front": "img/MediumGrey-front.jpg",
+    "back": "img/MediumGrey-back.jpg"
+   }
+  }
+ ]
+}

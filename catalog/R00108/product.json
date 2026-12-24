@@ -1,0 +1,243 @@
+{
+ "sku": "R00108",
+ "handle": "r00108",
+ "title": "Enzyme Washed T-Shirt",
+ "brand": "Dirty Money",
+ "category": "T-Shirts",
+ "sub": "T-Shirts",
+ "kind": "tee",
+ "price": 18,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "250 gsm",
+ "fit": "",
+ "base": "../catalog/R00108/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 33.14,
+    "y": 26.43,
+    "w": 33.57,
+    "h": 45.14,
+    "widthIn": 14.3,
+    "heightIn": 19.2
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 33.57,
+    "y": 26.43,
+    "w": 32.71,
+    "h": 43.14,
+    "widthIn": 14.4,
+    "heightIn": 19.0
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 45.0,
+    "y": 29.43,
+    "w": 17.57,
+    "h": 17.57,
+    "widthIn": 4.4,
+    "heightIn": 4.4
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 37.43,
+    "y": 29.43,
+    "w": 17.57,
+    "h": 17.57,
+    "widthIn": 4.4,
+    "heightIn": 4.4
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "RetroBlack",
+   "name": "Retro Black",
+   "hex": "#1a1919",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/RetroBlack-front.jpg",
+   "images": {
+    "front": "img/RetroBlack-front.jpg",
+    "back": "img/RetroBlack-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "White",
+   "name": "White",
+   "hex": "#f1f1f1",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/White-front.jpg",
+   "images": {
+    "front": "img/White-front.jpg",
+    "back": "img/White-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Apricot",
+   "name": "Apricot",
+   "hex": "#f6f4e0",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/Apricot-front.jpg",
+   "images": {
+    "front": "img/Apricot-front.jpg",
+    "back": "img/Apricot-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Camel",
+   "name": "Camel",
+   "hex": "#b79a7e",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/Camel-front.jpg",
+   "images": {
+    "front": "img/Camel-front.jpg",
+    "back": "img/Camel-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "BrickRed",
+   "name": "Brick Red",
+   "hex": "#be7173",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/BrickRed-front.jpg",
+   "images": {
+    "front": "img/BrickRed-front.jpg",
+    "back": "img/BrickRed-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "GrayBlue",
+   "name": "Gray Blue",
+   "hex": "#79879a",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/GrayBlue-front.jpg",
+   "images": {
+    "front": "img/GrayBlue-front.jpg",
+    "back": "img/GrayBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "GrayGreen",
+   "name": "Gray Green",
+   "hex": "#7b7f6a",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/GrayGreen-front.jpg",
+   "images": {
+    "front": "img/GrayGreen-front.jpg",
+    "back": "img/GrayGreen-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Khaki",
+   "name": "KHAKI",
+   "hex": "#a59b90",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/Khaki-front.jpg",
+   "images": {
+    "front": "img/Khaki-front.jpg",
+    "back": "img/Khaki-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "DarkGray",
+   "name": "Dark Gray",
+   "hex": "#4c4c4c",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/DarkGray-front.jpg",
+   "images": {
+    "front": "img/DarkGray-front.jpg",
+    "back": "img/DarkGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

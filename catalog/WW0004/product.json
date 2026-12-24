@@ -1,0 +1,185 @@
+{
+ "sku": "WW0004",
+ "handle": "ww0004",
+ "title": "Essential Fleece Mock-Neck Crew Sweatshirt",
+ "brand": "Dirty Money",
+ "category": "Sweatshirts",
+ "sub": "Sweatshirts",
+ "kind": "tee",
+ "price": 33,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "350 gsm",
+ "fit": "",
+ "base": "../catalog/WW0004/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 36.43,
+    "y": 36.29,
+    "w": 27.43,
+    "h": 27.57,
+    "widthIn": 15.7,
+    "heightIn": 15.8
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 36.43,
+    "y": 36.29,
+    "w": 27.43,
+    "h": 27.57,
+    "widthIn": 15.7,
+    "heightIn": 15.8
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 44.14,
+    "y": 41.57,
+    "w": 11.57,
+    "h": 46.57,
+    "widthIn": 4.0,
+    "heightIn": 16.0
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 44.14,
+    "y": 41.57,
+    "w": 11.57,
+    "h": 46.57,
+    "widthIn": 4.0,
+    "heightIn": 16.0
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#2a2a2c",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "White",
+   "name": "White",
+   "hex": "#f4f2f3",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/White-front.jpg",
+   "images": {
+    "front": "img/White-front.jpg",
+    "back": "img/White-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "FlowerGray",
+   "name": "Flower Gray",
+   "hex": "#cdcdcd",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/FlowerGray-front.jpg",
+   "images": {
+    "front": "img/FlowerGray-front.jpg",
+    "back": "img/FlowerGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "CreamApricot",
+   "name": "Cream Apricot",
+   "hex": "#f3e7d6",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/CreamApricot-front.jpg",
+   "images": {
+    "front": "img/CreamApricot-front.jpg",
+    "back": "img/CreamApricot-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Pink",
+   "name": "Pink",
+   "hex": "#f9c9d4",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/Pink-front.jpg",
+   "images": {
+    "front": "img/Pink-front.jpg",
+    "back": "img/Pink-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

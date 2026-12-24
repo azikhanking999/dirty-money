@@ -1,0 +1,199 @@
+/* Sticker look on the pages that are not the home page (2026-12-05): All products, category, product and the design studio.
+   Same colours, black outlines, pills and hard shadows as the home page (lev-home.css, "Sticker look").
+   Scoped to <main class="stk-page"> and to .ls (the studio), so taking this file away gives the old look back.
+   Pages before this: prototype/_old/*.pages-v1.html */
+
+main.stk-page, .ls { --accent: #d4161c; --accent-hover: #a62424; --accent-soft: #ffe4d8; --violet: #d4161c; --violet-soft: #f1e2ff; --sun: #e8ded2; --blue: #4da2ff; --good-soft: #cdf5e1; }
+
+/* ---------- shared pieces ---------- */
+/* small labels are pills */
+main.stk-page .t-eyebrow:not(.pc__right .t-eyebrow):not(.cat-method .t-eyebrow):not(.talk__way .t-eyebrow):not(.pb-eyebrow .t-eyebrow) { display: inline-flex; align-items: center; width: fit-content; justify-self: start; padding: 6px 13px; border-radius: var(--r-pill); background: var(--wash, #e8ded2); border: 1.5px solid var(--ink); box-shadow: 0 2px 0 var(--ink); color: var(--ink); opacity: 1; font-weight: 700; letter-spacing: 0.07em; }
+main.stk-page section { --wash: #e8ded2; }
+main.stk-page section:nth-of-type(5n+2) { --wash: #55db9c; }
+main.stk-page section:nth-of-type(5n+3) { --wash: #e9ccff; }
+main.stk-page section:nth-of-type(5n+4) { --wash: #4da2ff; }
+main.stk-page section:nth-of-type(5n) { --wash: #e8ded2; }
+/* product tiles: black outline, hard shadow on hover, no glare */
+main.stk-page .pcard__img { border: 1.5px solid var(--ink); transition: box-shadow var(--d-medium) var(--ease-out), transform var(--d-medium) var(--ease-out); }
+main.stk-page .pcard:hover .pcard__img { box-shadow: 0 5px 0 var(--ink); }
+html.mo main.stk-page .btn--accent::before, html.mo main.stk-page .pcard__img::after { display: none; }
+html.mo main.stk-page .mo-deco { opacity: 0; }
+/* filter pills: white with a black outline, the chosen one yellow */
+main.stk-page .chip { background: #fff; border: 1.5px solid var(--ink); color: var(--ink); transition: background-color var(--d-fast), box-shadow var(--d-fast), transform var(--d-fast) var(--ease-out); }
+main.stk-page .chip:hover { background: #fff3b8; }
+main.stk-page .chip.is-on { background: #e8ded2; color: var(--ink); border-color: var(--ink); box-shadow: 0 3px 0 var(--ink); }
+main.stk-page .chip.is-on .t-num { opacity: 0.7; }
+main.stk-page .select { border: 1.5px solid var(--ink); border-radius: var(--r-pill); background-color: #fff; }
+main.stk-page .seg { border: 1.5px solid var(--ink); background: #fff; }
+main.stk-page .btn--ghost { --bg: #fff; --bd: var(--ink); border: 1.5px solid var(--ink); background: #fff; }
+main.stk-page .btn--ghost:hover { background: #e8ded2; }
+/* questions */
+main.stk-page .faq details { border: 1.5px solid var(--ink); transition: background-color var(--d-fast), box-shadow var(--d-fast); }
+main.stk-page .faq details[open] { background: #fff3b8; box-shadow: 0 4px 0 var(--ink); }
+main.stk-page .faq details[open] summary::before { color: var(--ink); }
+
+/* ---------- All products ---------- */
+main.stk-page .shop-count { justify-items: center; padding: 14px 24px 12px; border-radius: 26px; background: #e8ded2; border: 1.5px solid var(--ink); box-shadow: 0 5px 0 var(--ink); rotate: 4deg; }
+main.stk-page .shop-count strong { font-size: clamp(44px, 5.4vw, 76px); }
+main.stk-page .shop-count span { color: var(--ink); font-weight: 600; }
+main.stk-page .shop-bar { border-block: 1.5px solid var(--ink); }
+main.stk-page .shop-sub.is-on::after { background: #d4161c; height: 3px; }
+main.stk-page .shop-help { background: #dceeff; border: 1.5px solid var(--ink); box-shadow: 0 6px 0 var(--ink); }
+main.stk-page .shop-help .btn:not(.btn--accent):not(.btn--ghost) { box-shadow: 0 3px 0 rgba(14, 14, 16, 0.3); }
+
+/* ---------- Category ---------- */
+main.stk-page .cat-hero .t-eyebrow { background: #fff; }
+main.stk-page .cat-hero .btn--ghost { background: transparent; color: inherit; border-color: currentColor; }
+main.stk-page .cat-hero .btn--ghost:hover { background: rgba(255, 255, 255, 0.16); }
+main.stk-page .cat-sub { border: 1.5px solid var(--ink); background: #fff; }
+main.stk-page .cat-sub:hover { border-color: var(--ink); background: #fff3b8; }
+main.stk-page .cat-sub.is-on { background: #e8ded2; box-shadow: 0 4px 0 var(--ink); }
+main.stk-page .cat-sub.is-on .cat-sub__txt em { color: var(--ink); opacity: 0.72; }
+main.stk-page .cat-sub__img { border: 1.5px solid var(--ink); }
+main.stk-page .cat-check input { accent-color: #d4161c; }
+main.stk-page .cat-deco { background: #fff; border: 1.5px solid var(--ink); box-shadow: 0 6px 0 var(--ink); }
+main.stk-page .cat-spots li { border: 1.5px solid var(--ink); background: #dceeff; transition: transform var(--d-medium) var(--ease-out), box-shadow var(--d-medium) var(--ease-out); }
+main.stk-page .cat-spots li:nth-child(4n+2) { background: #fff3b8; }
+main.stk-page .cat-spots li:nth-child(4n+3) { background: #eedbff; }
+main.stk-page .cat-spots li:nth-child(4n) { background: #cdf5e1; }
+main.stk-page .cat-spots li:hover { transform: translateY(-3px); box-shadow: 0 4px 0 var(--ink); border-color: var(--ink); }
+main.stk-page .cat-spots li:nth-child(4n+1):hover { background: #dceeff; }
+main.stk-page .cat-spots li:nth-child(4n+2):hover { background: #fff3b8; }
+main.stk-page .cat-spots li:nth-child(4n+3):hover { background: #eedbff; }
+main.stk-page .cat-spots li:nth-child(4n):hover { background: #cdf5e1; }
+main.stk-page .cat-spots span { color: rgba(14, 14, 16, 0.7); }
+main.stk-page .cat-method { background: #4da2ff; color: var(--ink); border: 1.5px solid var(--ink); }
+main.stk-page .cat-method:nth-child(2n) { background: #e8ded2; }
+main.stk-page .cat-method .t-eyebrow, main.stk-page .cat-method strong small, main.stk-page .cat-method p { color: rgba(14, 14, 16, 0.76); }
+main.stk-page .cat-others .cat { border: 1.5px solid var(--ink); }
+
+/* ---------- Product ---------- */
+main.stk-page .pg-main { border: 1.5px solid var(--ink); }
+main.stk-page .pg-thumb { border: 1.5px solid var(--ink); opacity: 0.72; }
+main.stk-page .pg-thumb:hover, main.stk-page .pg-thumb.is-on { opacity: 1; border-color: var(--ink); }
+main.stk-page .pg-count { border: 1.5px solid var(--ink); background: #fff; }
+main.stk-page .pb-ship__card { border: 1.5px solid var(--ink); background: #dceeff; }
+main.stk-page .pb-ship__card:nth-child(2) { background: #fff3b8; }
+main.stk-page .pb-ship__card .t-muted, main.stk-page .pb-ship__card span { color: rgba(14, 14, 16, 0.7); }
+main.stk-page .pb-trust { border-top: 1.5px solid var(--ink); }
+main.stk-page .tag--good { background: #cdf5e1; color: var(--ink); border: 1.5px solid var(--ink); }
+/* calculator: each discount step has its own colour, the price is yellow on black */
+main.stk-page .pc-step { --c: #e9ccff; background: color-mix(in srgb, var(--c) 26%, #fff); color: rgba(14, 14, 16, 0.72); border: 1.5px solid color-mix(in srgb, var(--c) 70%, #0e0e10 12%); border-radius: 12px; cursor: pointer; }
+main.stk-page .pc-step:nth-child(2) { --c: #4da2ff; }
+main.stk-page .pc-step:nth-child(3) { --c: #55db9c; }
+main.stk-page .pc-step:nth-child(4) { --c: #e8ded2; }
+main.stk-page .pc-step:nth-child(5) { --c: #d4161c; }
+main.stk-page .pc-step:nth-child(6) { --c: #8f7dff; }
+main.stk-page .pc-step:nth-child(7) { --c: #ff8fc7; }
+main.stk-page .pc-step:hover { background: color-mix(in srgb, var(--c) 44%, #fff); }
+main.stk-page .pc-step.is-reached { background: var(--c); color: var(--ink); border-color: var(--c); }
+main.stk-page .pc-step.is-on { background: var(--c); color: var(--ink); border-color: var(--ink); transform: none; box-shadow: 0 3px 0 var(--ink); }
+main.stk-page .pc-ladder { gap: 6px; margin-top: 16px; }
+main.stk-page .pc-qty { border: 1.5px solid var(--ink); }
+main.stk-page .pc-unit { color: #e8ded2; }
+main.stk-page .pc-incl li::before { color: #e8ded2; }
+main.stk-page .pc-loc.is-on .select { background-color: #fff3b8; }
+main.stk-page .spec div { border: 1.5px solid var(--ink); background: #dceeff; }
+main.stk-page .spec div:nth-child(4n+2) { background: #fff3b8; }
+main.stk-page .spec div:nth-child(4n+3) { background: #eedbff; }
+main.stk-page .spec div:nth-child(4n) { background: #cdf5e1; }
+main.stk-page .spec span { color: rgba(14, 14, 16, 0.7); }
+main.stk-page .ptab ul.dots li::before { background: #d4161c; }
+/* the big price on a black panel is yellow (the home page's orange panel keeps its white price) */
+main.stk-page .bulk__num { color: #e8ded2; }
+
+/* ---------- Design studio (light touch: outlines, pills and the sticker colours; the layout and tools are unchanged) ---------- */
+.ls-top { border-bottom: 1.5px solid var(--ink); box-shadow: none; }
+.ls-top .btn--white { border: 1.5px solid var(--ink); background: #fff; }
+.ls-top .btn--white:hover { background: #e8ded2; }
+.ls-help { padding: 7px 12px; border: 1.5px solid var(--ink); border-radius: var(--r-pill); background: #fff; }
+.ls-steps button.is-on i { background: #e8ded2; color: var(--ink); box-shadow: 0 0 0 1.5px var(--ink); }
+.ls-steps button.is-done i { background: #55db9c; color: var(--ink); box-shadow: 0 0 0 1.5px var(--ink); }
+.ls-rail { border-right: 1.5px solid var(--ink); }
+.ls-rail button { border: 1.5px solid transparent; }
+.ls-rail button:hover { background: #fff3b8; }
+.ls-rail button.is-on { background: #e8ded2; color: var(--ink); border-color: var(--ink); box-shadow: 0 3px 0 var(--ink); }
+.ls-panel { border-right: 1.5px solid var(--ink); }
+.ls-prod { border: 1.5px solid var(--ink); box-shadow: none; background: #dceeff; }
+.ls-method { border-color: var(--ink); }
+.ls-method.is-on { background: #fff3b8; }
+.ls-chipbtn, .ls .chip { border: 1.5px solid var(--ink); background: #fff; }
+.ls .chip.is-on { background: #e8ded2; color: var(--ink); border-color: var(--ink); box-shadow: 0 2px 0 var(--ink); }
+.ls-tools { border: 1.5px solid var(--ink); background: #fff; }
+.ls-view { border-color: var(--ink); box-shadow: none; opacity: 0.8; }
+.ls-view:hover { opacity: 1; }
+.ls-view.is-on { opacity: 1; background: #fff3b8; box-shadow: 0 3px 0 var(--ink); }
+.ls-status { border-top: 1.5px solid var(--ink); }
+.ls-ladder__step { --c: #e9ccff; background: color-mix(in srgb, var(--c) 26%, #fff); color: rgba(14, 14, 16, 0.72); border: 1.5px solid color-mix(in srgb, var(--c) 70%, #0e0e10 12%); border-radius: 10px; }
+.ls-ladder__step:nth-child(2) { --c: #4da2ff; }
+.ls-ladder__step:nth-child(3) { --c: #55db9c; }
+.ls-ladder__step:nth-child(4) { --c: #e8ded2; }
+.ls-ladder__step:nth-child(5) { --c: #d4161c; }
+.ls-ladder__step:nth-child(6) { --c: #8f7dff; }
+.ls-ladder__step:nth-child(7) { --c: #ff8fc7; }
+.ls-ladder__step.is-reached { background: var(--c); color: var(--ink); border-color: var(--c); }
+.ls-ladder__step.is-on { background: var(--c); color: var(--ink); border-color: var(--ink); transform: none; box-shadow: 0 2px 0 var(--ink); }
+.ls .t-eyebrow { color: var(--ink); }
+.ls .select, .ls .input { border: 1.5px solid var(--ink); }
+.ls-sizecard { border: 1.5px solid var(--ink); }
+
+/* ---------- All products: top banner (2026-12-05) ---------- */
+.all-hero { background: #4da2ff; color: var(--ink); border-bottom: 1.5px solid var(--ink); overflow: hidden; }
+.all-hero .crumbs { color: inherit; opacity: 0.78; }
+.all-hero .crumbs li + li::before { color: currentColor; opacity: 0.5; }
+.all-hero__in { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: clamp(20px, 4vw, 56px); align-items: center; padding-block: clamp(12px, 3vw, 32px) clamp(44px, 6vw, 76px); }
+.all-hero__copy { display: grid; gap: 22px; justify-items: start; }
+.all-hero .t-display { font-size: clamp(40px, 6.4vw, 92px); }
+.all-hero .t-lead { color: inherit; opacity: 0.88; max-width: 46ch; }
+main.stk-page .all-hero .t-eyebrow { background: #e8ded2; }
+.all-facts { display: flex; flex-wrap: wrap; gap: 14px 0; }
+.all-facts li { display: grid; gap: 2px; padding: 0 20px; border-left: 1.5px solid currentColor; }
+.all-facts li:first-child { padding-left: 0; border-left: 0; }
+.all-facts strong { font-family: var(--font-display); font-weight: 800; font-size: clamp(20px, 2.2vw, 28px); letter-spacing: -0.03em; line-height: 1; white-space: nowrap; }
+.all-facts span { font-size: 13px; }
+.all-facts li > span { opacity: 0.8; }
+.all-hero .hero__cta { display: flex; flex-wrap: wrap; gap: 10px; }
+.all-hero__stage { position: relative; aspect-ratio: 1 / 0.9; }
+.all-card { position: absolute; display: block; width: 46%; aspect-ratio: 4 / 4.6; padding: 6%; border-radius: 22px; background: #fff; border: 1.5px solid var(--ink); box-shadow: 0 6px 0 var(--ink); rotate: var(--r, 0deg); overflow: hidden; transition: rotate var(--d-medium) var(--ease-out), translate var(--d-medium) var(--ease-out); }
+.all-card img { width: 100%; height: 100%; object-fit: contain; }
+.all-card--1 { left: 2%; top: 4%; --r: -6deg; background: #fff3b8; }
+.all-card--2 { right: 2%; top: 0; --r: 5deg; background: #cdf5e1; }
+.all-card--3 { left: 14%; bottom: 0; --r: 4deg; z-index: 2; }
+.all-card--4 { right: 6%; bottom: 6%; --r: -5deg; z-index: 1; background: #eedbff; }
+.all-hero__stage:hover .all-card { rotate: calc(var(--r) * 0.4); }
+.all-tag { position: absolute; z-index: 3; padding: 7px 13px; border-radius: var(--r-pill); border: 1.5px solid var(--ink); box-shadow: 0 3px 0 var(--ink); font-size: 13px; font-weight: 700; white-space: nowrap; }
+.all-tag--1 { left: -2%; bottom: 20%; background: #e8ded2; rotate: -8deg; }
+.all-tag--2 { right: 0; top: 44%; background: #fff; rotate: 6deg; }
+@media (max-width: 900px) {
+  .all-hero__in { grid-template-columns: 1fr; }
+  .all-hero__stage { aspect-ratio: 1 / 0.8; max-width: 520px; width: 100%; justify-self: center; }
+}
+@media (max-width: 480px) { .all-card { border-radius: 16px; box-shadow: 0 4px 0 var(--ink); } .all-tag { font-size: 12px; padding: 5px 10px; } .all-facts li { padding: 0 14px; } }
+
+/* 2026-12-05: more air around the group tiles and the filter bar (his ask: "fix the spacing in this section") */
+main.stk-page .cat-subs { padding-block: clamp(28px, 3.4vw, 44px) clamp(18px, 2vw, 26px); }
+main.stk-page .cat-subs__row { gap: 14px; padding: 2px 2px 8px; }
+main.stk-page .cat-sub { grid-template-columns: 56px auto; gap: 14px; padding: 10px 24px 10px 10px; }
+main.stk-page .cat-sub__img { width: 56px; height: 64px; }
+main.stk-page .cat-sub__txt { gap: 3px; }
+main.stk-page .shop-bar { padding: 16px 0; gap: 20px; }
+main.stk-page .shop-cats { gap: 10px; padding: 2px 2px 5px; }
+main.stk-page .shop-cats .chip { min-height: 42px; padding: 0 18px; }
+main.stk-page .cat-bar__left { gap: 22px; }
+main.stk-page .cat-bar__right { gap: 20px; }
+main.stk-page .cat-grid, main.stk-page .shop-bar + .shop-subs + .pgrid { padding-top: 32px; }
+@media (max-width: 900px) {
+  main.stk-page .cat-bar__left { gap: 12px; }
+  main.stk-page .shop-bar { padding: 14px 0; gap: 12px; }
+  main.stk-page .cat-sub { padding: 8px 18px 8px 8px; gap: 12px; }
+  main.stk-page .cat-subs__row { gap: 10px; }
+}
+/* on a wide screen the tiles share one row in equal widths (a long name goes onto two lines) instead of being cut at the edge */
+@media (min-width: 1320px) {
+  main.stk-page .cat-subs__row { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 12px; overflow: visible; }
+  main.stk-page .cat-sub { grid-template-columns: 52px minmax(0, 1fr); gap: 12px; padding: 10px 14px 10px 10px; }
+  main.stk-page .cat-sub__img { width: 52px; height: 60px; }
+  main.stk-page .cat-sub__txt { min-width: 0; }
+  main.stk-page .cat-sub__txt strong { white-space: normal; text-wrap: balance; line-height: 1.15; }
+  main.stk-page .cat-sub__txt em { white-space: nowrap; }
+}

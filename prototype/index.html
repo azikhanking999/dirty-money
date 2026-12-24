@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dirty Money | Drop Collections</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
+<link rel="stylesheet" href="shop.css">
+<link rel="stylesheet" href="nav.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<nav id="nav"></nav>
+
+<header id="top" class="mast">
+  <div class="word"><span>Dirty Money</span></div>
+  <div class="rule"></div>
+  <div class="meta up">
+    <span>Drop 01</span>
+    <p>Our own artwork on washed, oversized tees, hoodies and sweats. Each piece is printed after you order it.</p>
+    <span class="r">Made to order</span>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="img/hero.webp" fetchpriority="high" alt="Model from behind in a washed black oversized tee with a large crowned veiled figure printed on the back">
+  <div class="copy">
+    <span class="up">The Veiled Crown Tee</span>
+    <h1>Worn like<br>a relic.</h1>
+    <div class="btns"><a class="btn fill" href="collection.html">Shop the drop</a><a class="btn" href="make.html">Design your own</a></div>
+  </div>
+  <a class="hero-card" href="item.html?d=0"><img src="img/crown-black.webp" alt=""><span class="up">In this picture</span><b id="hero-name"></b><span class="up" id="hero-price"></span></a>
+</section>
+
+<div class="ticker up" aria-hidden="true"><div><span>No minimum order</span><span>Printed when you order</span><span>You approve a mockup first</span><span>Ships in the USA</span><span>Any two pieces, $10 off</span><span>File checked by a person</span><span>No minimum order</span><span>Printed when you order</span><span>You approve a mockup first</span><span>Ships in the USA</span><span>Any two pieces, $10 off</span><span>File checked by a person</span></div></div>
+
+<section class="say rv" id="say"><p id="say-text"></p></section>
+
+<section id="designs">
+  <div class="head rv"><h2>The<br>designs.</h2><p>Open a design to see every garment it is printed on.</p></div>
+  <div class="scroller wide" id="design-row"></div>
+</section>
+
+<section id="collection">
+  <div class="head rv"><h2>Drop 01</h2><p class="up">Demo designs and sample pictures<br><a class="link" href="collection.html">See all pieces</a></p></div>
+  <div class="chips" id="chips"></div>
+  <div class="grid feat" id="grid"></div>
+</section>
+
+<section class="spot" id="spot"></section>
+
+<section id="shop-by">
+  <div class="head rv"><h2>Shop by<br>garment.</h2></div>
+  <div class="tiles four" id="drop-tiles"></div>
+</section>
+
+<section id="sets-home">
+  <div class="head rv"><h2>Worn<br>together.</h2><p>Any two pieces in one order take $10 off. Here are a few pairs to start with.</p></div>
+  <div class="grid sets" id="sets"></div>
+</section>
+
+<section class="custom cross" id="custom">
+  <div class="head rv"><h2>Your own<br>artwork.</h2><div><p>The Custom Studio prints your artwork on the same blank garments. You can order a single piece.</p><div class="btns"><a class="btn fill" href="make.html">Go to Custom Studio</a></div></div></div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="head rv"><h2>Questions.</h2></div>
+  <div class="folds">
+    <details><summary>Is there a minimum order?</summary><div><p>No. You can order a single piece, from the drop or with your own artwork.</p></div></details>
+    <details><summary>Where do you ship?</summary><div><p>In the USA only for now.</p></div></details>
+    <details><summary>How long does it take?</summary><div><p>Every piece is printed after you order. Each garment page shows its estimated delivery time.</p></div></details>
+    <details><summary>Is there a discount for more than one piece?</summary><div><p>Yes. Any two pieces in one order take $10 off.</p></div></details>
+  </div>
+</section>
+
+<footer id="foot"></footer>
+
+<script src="prices.js"></script>
+<script src="shop.js"></script>
+<script src="items.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+$("grid").innerHTML = ITEMS.map(cardHtml).join("");
+$("chips").innerHTML = ["All", ...CATS.map(c => c[1])].map((n, k) => `<button aria-pressed="${!k}">${n}</button>`).join("");
+$("chips").onclick = e => {
+  const b = e.target.closest("button"); if (!b) return;
+  [...$("chips").children].forEach(x => x.setAttribute("aria-pressed", x === b));
+  $("grid").classList.toggle("feat", b.textContent === "All");
+  document.querySelectorAll("#grid .card").forEach(c => c.hidden = b.textContent !== "All" && c.dataset.c !== b.textContent);
+};
+$("hero-name").textContent = ITEMS[0][1]; $("hero-price").textContent = "$" + ITEMS[0][2];
+$("sets").innerHTML = setCards();
+/* the statement lights up word by word */
+$("say-text").textContent = `${DESIGNS.filter(d => ITEMS.some(i => i[1].startsWith(d))).length} designs on ${ITEMS.length} pieces. We draw the artwork. Each piece is printed only after you order it.`;
+$("say").firstElementChild.innerHTML = $("say").textContent.trim().split(" ").map((w, n) => `<span style="--i:${n}">${w}</span>`).join(" ");
+/* one card per design: its first picture, and how many garments carry it */
+$("design-row").innerHTML = DESIGNS.map(d => { const list = ITEMS.filter(i => i[1].startsWith(d)); return list.length ? `<a class="design rv" href="collection.html?design=${encodeURIComponent(d)}"><figure><img loading="lazy" decoding="async" src="img/${list[0][3]}.webp" alt="${d}"></figure><h3>${d}</h3><span class="up">${list.length} ${list.length === 1 ? "piece" : "pieces"} · from $${Math.min(...list.map(i => i[2]))}</span></a>` : ""; }).join("");
+/* spotlight: the heaviest piece in the drop */
+const spot = [...ITEMS].sort((a, b) => (+gsmOf(b[4]) || 0) - (+gsmOf(a[4]) || 0))[0], blank = TS_ITEMS.find(t => t.k === spot[4]);
+$("spot").innerHTML = `<a class="rv" href="item.html?d=${ITEMS.indexOf(spot)}"><figure><img loading="lazy" decoding="async" src="img/${spot[3]}.webp" alt="${spot[1]}"></figure></a>
+  <div class="rv"><span class="up">Spotlight</span><h2>${spot[1]}</h2>
+  <p class="weight"><b>${blank ? blank.gsm : ""}</b><span class="up">gsm<br>fabric weight</span></p>
+  <dl class="facts"><div><dt>Fabric</dt><dd>${blank ? blank.fb : ""}</dd></div><div><dt>Colour</dt><dd>${spot[5]}</dd></div><div><dt>Sizes</dt><dd>${blank ? blank.sz.join(", ") : ""}</dd></div><div><dt>Price</dt><dd>$${spot[2]}</dd></div></dl>
+  <div class="btns"><a class="btn solid" href="item.html?d=${ITEMS.indexOf(spot)}">View piece</a><a class="btn" href="collection.html">See the whole drop</a></div></div>`;
+$("drop-tiles").innerHTML = CATS.map(c => { const list = ITEMS.filter(i => i[0] === c[1]); return `<a class="tile rv" href="${catUrl(c[0])}"><figure><img loading="lazy" decoding="async" src="img/${list[0][3]}.webp" alt="${c[1]}"></figure><h3>${c[1]}</h3><span class="up">${list.length} ${list.length === 1 ? "piece" : "pieces"}</span></a>`; }).join("");
+chrome("collection");
+</script>
+</body>
+</html>

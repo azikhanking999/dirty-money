@@ -1,0 +1,255 @@
+{
+ "sku": "R00286",
+ "handle": "r00286",
+ "title": "Oversize Fleeced Hoodie",
+ "brand": "Dirty Money",
+ "category": "Hoodies",
+ "sub": "Hoodies",
+ "kind": "tee",
+ "price": 34,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtf"
+ ],
+ "material": "350 gsm",
+ "fit": "",
+ "base": "../catalog/R00286/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 35.43,
+    "y": 39.57,
+    "w": 29.29,
+    "h": 22.86,
+    "widthIn": 13.8,
+    "heightIn": 10.8
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 35.86,
+    "y": 39.57,
+    "w": 28.57,
+    "h": 38.29,
+    "widthIn": 13.8,
+    "heightIn": 18.5
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 48.86,
+    "y": 35.71,
+    "w": 13.29,
+    "h": 50.0,
+    "widthIn": 3.7,
+    "heightIn": 13.8
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 43.57,
+    "y": 35.71,
+    "w": 13.29,
+    "h": 50.0,
+    "widthIn": 3.7,
+    "heightIn": 13.8
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#000000",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "White",
+   "name": "White",
+   "hex": "#ffffff",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/White-front.jpg",
+   "images": {
+    "front": "img/White-front.jpg",
+    "back": "img/White-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "OatGray",
+   "name": "Oat Gray",
+   "hex": "#ede9dd",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/OatGray-front.jpg",
+   "images": {
+    "front": "img/OatGray-front.jpg",
+    "back": "img/OatGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "FlowerGray",
+   "name": "Flower Gray",
+   "hex": "#d9d9dd",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/FlowerGray-front.jpg",
+   "images": {
+    "front": "img/FlowerGray-front.jpg",
+    "back": "img/FlowerGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "DarkPurple",
+   "name": "Dark Purple",
+   "hex": "#b29caf",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/DarkPurple-front.jpg",
+   "images": {
+    "front": "img/DarkPurple-front.jpg",
+    "back": "img/DarkPurple-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "KleinBlue",
+   "name": "Klein Blue",
+   "hex": "#4657c9",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/KleinBlue-front.jpg",
+   "images": {
+    "front": "img/KleinBlue-front.jpg",
+    "back": "img/KleinBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Gray",
+   "name": "Gray",
+   "hex": "#5f6368",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Gray-front.jpg",
+   "images": {
+    "front": "img/Gray-front.jpg",
+    "back": "img/Gray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Coffee",
+   "name": "Coffee",
+   "hex": "#50251d",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Coffee-front.jpg",
+   "images": {
+    "front": "img/Coffee-front.jpg",
+    "back": "img/Coffee-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "NavyBlue",
+   "name": "Navy Blue",
+   "hex": "#202742",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/NavyBlue-front.jpg",
+   "images": {
+    "front": "img/NavyBlue-front.jpg",
+    "back": "img/NavyBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "EdenGreen",
+   "name": "Eden Green",
+   "hex": "#05392d",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/EdenGreen-front.jpg",
+   "images": {
+    "front": "img/EdenGreen-front.jpg",
+    "back": "img/EdenGreen-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

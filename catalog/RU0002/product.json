@@ -1,0 +1,202 @@
+{
+ "sku": "RU0002",
+ "handle": "ru0002",
+ "title": "Unisex Seamless T-Shirt",
+ "brand": "Dirty Money",
+ "category": "T-Shirts",
+ "sub": "T-Shirts",
+ "kind": "tee",
+ "price": 10,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL",
+  "3XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "230 gsm",
+ "fit": "",
+ "base": "../catalog/RU0002/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 30.0,
+    "y": 24.0,
+    "w": 41.0,
+    "h": 53.86,
+    "widthIn": 13.9,
+    "heightIn": 18.2
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 29.71,
+    "y": 24.0,
+    "w": 40.0,
+    "h": 52.86,
+    "widthIn": 14.1,
+    "heightIn": 18.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 44.86,
+    "y": 29.0,
+    "w": 17.57,
+    "h": 17.57,
+    "widthIn": 4.3,
+    "heightIn": 4.3
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 37.43,
+    "y": 29.0,
+    "w": 17.57,
+    "h": 17.57,
+    "widthIn": 4.3,
+    "heightIn": 4.3
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "ClasicBlack",
+   "name": "Clasic Black",
+   "hex": "#141414",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/ClasicBlack-front.jpg",
+   "images": {
+    "front": "img/ClasicBlack-front.jpg",
+    "back": "img/ClasicBlack-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "SolidWhite",
+   "name": "Solid White",
+   "hex": "#f9f9fa",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/SolidWhite-front.jpg",
+   "images": {
+    "front": "img/SolidWhite-front.jpg",
+    "back": "img/SolidWhite-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "MildApricot",
+   "name": "Mild Apricot",
+   "hex": "#e7e0ce",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/MildApricot-front.jpg",
+   "images": {
+    "front": "img/MildApricot-front.jpg",
+    "back": "img/MildApricot-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "BlossomPink",
+   "name": "Blossom Pink",
+   "hex": "#fdc3c6",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/BlossomPink-front.jpg",
+   "images": {
+    "front": "img/BlossomPink-front.jpg",
+    "back": "img/BlossomPink-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Lavender",
+   "name": "Lavender",
+   "hex": "#aba2ce",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/Lavender-front.jpg",
+   "images": {
+    "front": "img/Lavender-front.jpg",
+    "back": "img/Lavender-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LavaSmoke",
+   "name": "Lava Smoke",
+   "hex": "#5f5b6a",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/LavaSmoke-front.jpg",
+   "images": {
+    "front": "img/LavaSmoke-front.jpg",
+    "back": "img/LavaSmoke-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

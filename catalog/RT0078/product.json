@@ -1,0 +1,201 @@
+{
+ "sku": "RT0078",
+ "handle": "rt0078",
+ "title": "Vintage Wash Cotton T-Shirt",
+ "brand": "Dirty Money",
+ "category": "T-Shirts",
+ "sub": "T-Shirts",
+ "kind": "tee",
+ "price": 17,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "230 gsm",
+ "fit": "",
+ "base": "../catalog/RT0078/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 30.0,
+    "y": 24.71,
+    "w": 39.57,
+    "h": 51.43,
+    "widthIn": 15.1,
+    "heightIn": 19.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 30.14,
+    "y": 24.71,
+    "w": 39.57,
+    "h": 51.43,
+    "widthIn": 15.1,
+    "heightIn": 19.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 45.0,
+    "y": 29.0,
+    "w": 17.86,
+    "h": 17.86,
+    "widthIn": 4.4,
+    "heightIn": 4.4
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 37.29,
+    "y": 29.0,
+    "w": 17.86,
+    "h": 17.86,
+    "widthIn": 4.4,
+    "heightIn": 4.4
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#252425",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LightApricot",
+   "name": "Light Apricot",
+   "hex": "#e4ddcd",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/LightApricot-front.jpg",
+   "images": {
+    "front": "img/LightApricot-front.jpg",
+    "back": "img/LightApricot-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LightGray",
+   "name": "Light Gray",
+   "hex": "#c3c3c5",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/LightGray-front.jpg",
+   "images": {
+    "front": "img/LightGray-front.jpg",
+    "back": "img/LightGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Coffee",
+   "name": "Coffee",
+   "hex": "#948376",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Coffee-front.jpg",
+   "images": {
+    "front": "img/Coffee-front.jpg",
+    "back": "img/Coffee-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "GrayBlue",
+   "name": "Gray Blue",
+   "hex": "#555f71",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/GrayBlue-front.jpg",
+   "images": {
+    "front": "img/GrayBlue-front.jpg",
+    "back": "img/GrayBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "RoyalBlue",
+   "name": "Royal Blue",
+   "hex": "#232936",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/RoyalBlue-front.jpg",
+   "images": {
+    "front": "img/RoyalBlue-front.jpg",
+    "back": "img/RoyalBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

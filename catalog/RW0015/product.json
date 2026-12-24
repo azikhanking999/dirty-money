@@ -1,0 +1,157 @@
+{
+ "sku": "RW0015",
+ "handle": "rw0015",
+ "title": "Mineral Wash Frayed-Hem Hoodie",
+ "brand": "Dirty Money",
+ "category": "Hoodies",
+ "sub": "Hoodies",
+ "kind": "tee",
+ "price": 52,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg"
+ ],
+ "material": "340 gsm",
+ "fit": "",
+ "base": "../catalog/RW0015/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 33.86,
+    "y": 35.43,
+    "w": 32.14,
+    "h": 36.29,
+    "widthIn": 14.7,
+    "heightIn": 16.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 33.86,
+    "y": 35.43,
+    "w": 32.14,
+    "h": 36.29,
+    "widthIn": 14.7,
+    "heightIn": 16.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 49.71,
+    "y": 40.86,
+    "w": 11.43,
+    "h": 45.71,
+    "widthIn": 3.6,
+    "heightIn": 14.4
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 44.29,
+    "y": 40.86,
+    "w": 11.43,
+    "h": 45.71,
+    "widthIn": 3.6,
+    "heightIn": 14.4
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#333230",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Gray",
+   "name": "Gray",
+   "hex": "#69665f",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Gray-front.jpg",
+   "images": {
+    "front": "img/Gray-front.jpg",
+    "back": "img/Gray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Blue",
+   "name": "Blue",
+   "hex": "#93a9b5",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/Blue-front.jpg",
+   "images": {
+    "front": "img/Blue-front.jpg",
+    "back": "img/Blue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

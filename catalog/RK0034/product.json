@@ -1,0 +1,101 @@
+{
+ "sku": "RK0034",
+ "handle": "rk0034",
+ "title": "Essential Straight-Leg Sweatpants",
+ "brand": "Dirty Money",
+ "category": "Pants & Sweatpants",
+ "sub": "Pants & Sweatpants",
+ "kind": "tee",
+ "price": 31,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "320 gsm",
+ "fit": "",
+ "base": "../catalog/RK0034/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 30.43,
+    "y": 63.86,
+    "w": 14.0,
+    "h": 26.29,
+    "widthIn": 6.7,
+    "heightIn": 12.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 36.29,
+    "y": 21.0,
+    "w": 8.14,
+    "h": 8.14,
+    "widthIn": 3.9,
+    "heightIn": 3.9
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTF",
+  "DTG"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#242424",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg"
+   }
+  },
+  {
+   "code": "FlowerGray",
+   "name": "Flower Gray",
+   "hex": "#c6c6c6",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/FlowerGray-front.jpg",
+   "images": {
+    "front": "img/FlowerGray-front.jpg",
+    "back": "img/FlowerGray-back.jpg"
+   }
+  }
+ ]
+}

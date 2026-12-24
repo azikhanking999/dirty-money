@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Design studio · Dirty Money</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&display=swap">
+  <link rel="stylesheet" href="../theme/assets/lev-base.css">
+  <link rel="stylesheet" href="../theme/assets/lev-studio.css">
+  <link rel="stylesheet" href="../theme/assets/lev-pages.css">
+  <link rel="stylesheet" href="../theme/assets/brand.css">
+<script src="theme.js"></script>
+</head>
+<body>
+  <div id="studio"></div>
+  <script src="prices.js"></script>
+  <script src="items.js"></script>
+  <script src="data.js"></script>
+  <script src="../theme/assets/lev-pricing.js"></script>
+  <script src="../theme/assets/inkfold-store.js"></script>
+  <script src="../theme/assets/inkfold-render.js"></script>
+  <script src="../theme/assets/lev-studio.js"></script>
+  <script>
+    (async function () {
+      const q = new URLSearchParams(location.search);
+      const D = window.LEV_DATA, sku = q.get("sku") || "RT0080";
+      const [product, pricing, clipart] = await Promise.all([D.product(sku), D.pricing, D.clipart].map(u => fetch(u).then(r => r.json())));
+      window.studio = LevStudio.mount(document.getElementById("studio"), {
+        product, pricing, clipart, colour: q.get("color"), brand: D.brand,
+        homeUrl: D.url.home, productUrl: "custom.html", cartUrl: D.url.cart, studioUrl: "studio.html" + location.search
+      });
+    })();
+  </script>
+  <script src="studio-plus.js"></script>
+</body>
+</html>

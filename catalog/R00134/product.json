@@ -1,0 +1,131 @@
+{
+ "sku": "R00134",
+ "handle": "r00134",
+ "title": "Vintage Washed Hand-Frayed T-Shirt",
+ "brand": "Dirty Money",
+ "category": "T-Shirts",
+ "sub": "T-Shirts",
+ "kind": "tee",
+ "price": 22,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "260 gsm",
+ "fit": "",
+ "base": "../catalog/R00134/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 32.29,
+    "y": 24.0,
+    "w": 36.14,
+    "h": 47.86,
+    "widthIn": 14.7,
+    "heightIn": 19.5
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 33.0,
+    "y": 24.0,
+    "w": 34.71,
+    "h": 46.14,
+    "widthIn": 14.7,
+    "heightIn": 19.5
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 45.43,
+    "y": 30.29,
+    "w": 16.57,
+    "h": 16.57,
+    "widthIn": 4.6,
+    "heightIn": 4.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 38.0,
+    "y": 30.29,
+    "w": 16.57,
+    "h": 16.57,
+    "widthIn": 4.6,
+    "heightIn": 4.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "VintageBlackGray",
+   "name": "Vintage Black Gray",
+   "hex": "#323333",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/VintageBlackGray-front.jpg",
+   "images": {
+    "front": "img/VintageBlackGray-front.jpg",
+    "back": "img/VintageBlackGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

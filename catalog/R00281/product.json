@@ -1,0 +1,145 @@
+{
+ "sku": "R00281",
+ "handle": "r00281",
+ "title": "Oversized Long Sleeve",
+ "brand": "Dirty Money",
+ "category": "Shirts",
+ "sub": "Long Sleeve Shirts",
+ "kind": "tee",
+ "price": 26,
+ "min": 1,
+ "sizes": [
+  "XS",
+  "S",
+  "M",
+  "L",
+  "XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "305 gsm",
+ "fit": "Oversized",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "base": "../catalog/R00281/",
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 30.71,
+    "y": 21.0,
+    "w": 38.29,
+    "h": 50.29,
+    "widthIn": 14.8,
+    "heightIn": 19.5
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 30.86,
+    "y": 21.0,
+    "w": 38.29,
+    "h": 50.29,
+    "widthIn": 15.6,
+    "heightIn": 20.5
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 52.57,
+    "y": 30.57,
+    "w": 10.14,
+    "h": 55.14,
+    "widthIn": 2.9,
+    "heightIn": 15.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 40.29,
+    "y": 30.57,
+    "w": 10.14,
+    "h": 55.14,
+    "widthIn": 2.9,
+    "heightIn": 15.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#000000",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "White",
+   "name": "White",
+   "hex": "#ffffff",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/White-front.jpg",
+   "images": {
+    "front": "img/White-front.jpg",
+    "back": "img/White-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ],
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "chest": false
+}

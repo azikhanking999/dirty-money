@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dirty Money</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shop.css">
+<link rel="stylesheet" href="nav.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<nav id="nav"></nav>
+<main class="item" id="item"></main>
+<section id="more-wrap"><div class="head"><h2 id="more-title"></h2><a class="up link" id="more-link"></a></div><div class="grid" id="more"></div></section>
+<footer id="foot"></footer>
+<script src="prices.js"></script>
+<script src="shop.js"></script>
+<script src="items.js"></script>
+<script src="gallery.js"></script>
+<script src="sizes.js"></script>
+<script src="studio-rules.js"></script>
+<script src="../theme/assets/inkfold-store.js"></script>
+<script>
+const $ = id => document.getElementById(id), q = new URLSearchParams(location.search);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const facts = rows => `<dl class="facts">${rows.filter(r => r[1]).map(r => `<div><dt>${r[0]}</dt><dd>${esc(r[1])}</dd></div>`).join("")}</dl>`;
+const fold = (title, body, open) => `<details${open ? " open" : ""}><summary>${title}</summary><div>${body}</div></details>`;
+const days = d => d ? d.replace("-", " to ") + " days" : "";
+function gallery(pics){
+  return `<div class="gallery"><figure class="main"><img id="big" src="${pics[0][0]}" alt="${esc(pics[0][1])}"></figure>
+  ${pics.length > 1 ? `<div class="thumbs">${pics.map((p, n) => `<button type="button" aria-pressed="${!n}" data-src="${p[0]}" data-alt="${esc(p[1])}"><img loading="lazy" src="${p[2] || p[0]}" alt=""></button>`).join("")}</div>` : ""}</div>`;
+}
+/* every gallery picture of a garment: [big, alt, small] */
+const shots = (code, name) => Array.from({length: (typeof DM_GALLERY !== "undefined" && DM_GALLERY[code]) || 0}, (_, n) => { const f = String(n + 1).padStart(2, "0") + ".jpg"; return [`img/g/${code}/${f}`, `${name}, picture ${n + 1}`, `img/g/${code}/s/${f}`]; });
+/* size chart of a garment, in inches with a switch to cm */
+function sizeChart(code){
+  const c = typeof DM_SIZES !== "undefined" && DM_SIZES[code]; if (!c) return "";
+  const table = u => `<table class="chart" data-unit="${u ? "cm" : "in"}"${u ? " hidden" : ""}><thead><tr><th>Size</th>${c.s.map(s => `<th>${esc(s)}</th>`).join("")}</tr></thead><tbody>${c.r.map(r => `<tr><th>${esc(r[0])}</th>${r[1 + u].map(v => `<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+  return fold("Size chart", `<div class="units" id="units"><button type="button" aria-pressed="true" data-unit="in">Inches</button><button type="button" aria-pressed="false" data-unit="cm">Centimetres</button></div><div class="chart-wrap">${table(0)}${table(1)}</div><p class="note">Measured with the garment laid flat. Allow a small difference from piece to piece.</p>`);
+}
+const sizeRow = list => `<div class="pick"><div class="up"><span>Size</span><span id="size-name"></span></div><div class="sizes" id="sizes">${list.map(s => `<button type="button" aria-pressed="false">${esc(s)}</button>`).join("")}</div></div>`;
+
+const piece = q.has("d") ? ITEMS[+q.get("d")] : null;
+const ts = piece ? TS_ITEMS.find(i => i.k === piece[4]) : TS_ITEMS.find(i => i.s === q.get("s"));
+
+if (piece) {
+  /* ----- one of our own designs: pick a size, add to bag ----- */
+  const cat = CATS.find(c => c[1] === piece[0]), sku = STUDIO[piece[4].toLowerCase()], index = ITEMS.indexOf(piece);
+  document.title = piece[1] + " | Dirty Money";
+  chrome("collection", cat[0]);
+  const pics = [[`img/${piece[3]}.webp`, piece[1]]];
+  if (ts) pics.push([`img/ts/${ts.s}-b.jpg`, "The blank garment worn by a model"], [`img/ts/${ts.s}-a.jpg`, "The blank garment"]);
+  $("item").innerHTML = gallery(pics) + `<div class="info">
+    <p class="crumb up"><a href="collection.html">Drop Collections</a> / <a href="${catUrl(cat[0])}">${cat[1]}</a></p>
+    <h1>${esc(piece[1])}</h1>
+    <p class="price">$${piece[2]}<span class="up">Any two pieces, $${SET_OFF} off</span></p>
+    <div class="pick"><div class="up"><span>Colour</span><span>${esc(piece[5])}</span></div><div class="swatches"><i style="background:${piece[6]}" class="on"></i></div></div>
+    ${sizeRow(ts ? ts.sz : ["S", "M", "L", "XL", "2XL"])}
+    <div class="buy"><div class="qty"><button type="button" id="less" aria-label="One less">&minus;</button><output id="qty">1</output><button type="button" id="plus" aria-label="One more">+</button></div>
+    <button type="button" class="btn solid" id="add">Add to bag</button></div>
+    <p class="note" id="note" role="status"></p>
+    ${sku ? `<a class="btn wide" href="studio.html?sku=${sku}">Put your own art on this garment</a>` : ""}
+    <div class="folds">
+      ${fold("The piece", `<p>Our own design, printed on the garment when you order.</p>` + facts([["Garment", ts && ts.n], ["Weight", ts && ts.gsm && ts.gsm + " gsm"], ["Fabric", ts && ts.fb], ["Fit", ts && ts.g]]), true)}
+      ${ts ? sizeChart(ts.k) : ""}
+      ${fold("Delivery", `<p>We ship in the USA only for now.${ts && ts.d ? " Estimated " + days(ts.d) + " from your order." : ""}</p>`)}
+      ${fold("Draft notice", "<p>This is a demo design with a sample picture and a sample price. Checkout is a test and takes no payment.</p>")}
+    </div></div>`;
+  let size = "", qty = 1;
+  $("sizes").onclick = e => { const b = e.target.closest("button"); if (!b) return; size = b.textContent; [...$("sizes").children].forEach(x => x.setAttribute("aria-pressed", x === b)); $("size-name").textContent = size; $("note").textContent = ""; };
+  $("less").onclick = () => $("qty").textContent = qty = Math.max(1, qty - 1);
+  $("plus").onclick = () => $("qty").textContent = qty = Math.min(20, qty + 1);
+  $("add").onclick = () => { if (!size) { $("note").textContent = "Choose a size first."; return; } $("add").disabled = true; $("add").textContent = "Adding"; addPiece(index, size, qty).catch(() => { $("add").disabled = false; $("add").textContent = "Add to bag"; $("note").textContent = "Could not add this. Please try again."; }); };
+  $("more-title").textContent = "More from the drop";
+  $("more-link").textContent = "All pieces"; $("more-link").href = "collection.html";
+  $("more").innerHTML = [...ITEMS.filter(i => i !== piece && i[0] === piece[0]), ...ITEMS.filter(i => i !== piece && i[0] !== piece[0])].slice(0, 4).map(cardHtml).join("");
+} else if (ts) {
+  /* ----- a blank garment for the customer's own artwork ----- */
+  const slug = customCat(ts), cat = CUSTOM_CATS.find(c => c[0] === slug), sku = STUDIO[ts.k.toLowerCase()];
+  document.title = ts.n + " | Custom Studio | Dirty Money";
+  chrome("custom", slug);
+  let pics = shots(ts.k, ts.n);
+  if (!pics.length) { pics = [[`img/ts/${ts.s}-a.jpg`, ts.n]]; if (ts.model) pics.unshift([`img/ts/${ts.s}-b.jpg`, ts.n + " worn by a model"]); }
+  $("item").innerHTML = gallery(pics) + `<div class="info">
+    <p class="crumb up"><a href="custom.html">Custom Studio</a> / <a href="${catUrl(slug, "custom")}">${cat[1]}</a></p>
+    <h1>${esc(ts.n)}</h1>
+    <p class="price">${ts.p ? "From $" + ts.p : "Quote on request"}<span class="up">${ts.p ? "With one print" : ""}</span></p>
+    <p class="tags up"><span>No minimum</span></p>
+    <div class="pick"><div class="up"><span>Colour</span><span id="colour-name">${ts.cl.length} to choose from</span></div><div class="swatches" id="colours">${ts.cl.map(c => `<button type="button" aria-pressed="false" aria-label="${esc(c[0])}" title="${esc(c[0])}" style="background:${c[1]}"></button>`).join("")}</div></div>
+    ${ts.sz.length ? sizeRow(ts.sz) : ""}
+    <a class="btn solid wide" id="go" href="#">${sku ? "Design it in the studio" : "Send your design"}</a>
+    <p class="note">${sku ? "Upload your art, place it and see the price as you go." : "The studio does not open this garment yet. Email us your artwork and we send you a mockup and a price before anything is printed."}</p>
+    <div class="folds">
+      ${fold("The garment", facts([["Code", ts.k], ["Weight", ts.gsm && ts.gsm + " gsm"], ["Fabric", ts.fb], ["Made for", ts.g], ["Decoration", [ts.m, typeof DM_RULES !== "undefined" && DM_RULES[ts.k] && DM_RULES[ts.k].emb ? "embroidered text" : ""].filter(Boolean).join(", ")], ["Colours", ts.cl.length], ["Sizes", ts.sz.join(", ")]]), true)}
+      ${sizeChart(ts.k)}
+      ${fold("How custom works", "<p>You send or place your artwork. We make the file print ready and send you a mockup. Nothing is printed until you approve it. Order one piece or as many as you like.</p>")}
+      ${fold("Delivery", `<p>We ship in the USA only for now.${ts.d ? " Estimated " + days(ts.d) + " after you approve the mockup." : ""}</p>`)}
+    </div></div>`;
+  let colour = "", size = "", file = "";
+  const link = () => { $("go").href = sku ? "studio.html?sku=" + sku + (file ? "&color=" + file : "") : "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Custom " + ts.n + " (" + ts.k + ")" + (colour ? ", " + colour : "") + (size ? ", size " + size : "")); };
+  link();
+  $("colours").onclick = e => { const b = e.target.closest("button"); if (!b) return; colour = b.title; [...$("colours").children].forEach(x => x.setAttribute("aria-pressed", x === b)); $("colour-name").textContent = colour; link(); showColour(colour, b.style.background); };
+  /* the chosen colour's own pictures go to the front of the gallery */
+  const tone = v => (v.match(/\d+/g) || []).slice(0, 3).join(",");
+  const showColour = (name, rgb) => {
+    const all = (typeof DM_COLOUR_PICS !== "undefined" && DM_COLOUR_PICS[ts.k]) || {};
+    const hit = all[name] || Object.values(all).find(v => tone(v[2]) === tone(rgb)); if (!hit) return;
+    file = hit[0];
+    const own = Array.from({length: hit[1]}, (_, n) => [`img/g/${ts.k}/c/${hit[0]}-${n + 1}.jpg`, `${ts.n} in ${name}`, `img/g/${ts.k}/c/s/${hit[0]}-${n + 1}.jpg`]);
+    const box = document.querySelector(".thumbs"); if (!box) return;
+    box.querySelectorAll("[data-colour]").forEach(x => x.remove());
+    box.insertAdjacentHTML("afterbegin", own.map(p => `<button type="button" data-colour aria-pressed="false" data-src="${p[0]}" data-alt="${esc(p[1])}"><img src="${p[2]}" alt=""></button>`).join(""));
+    box.scrollTop = 0; box.scrollLeft = 0; box.firstElementChild.click(); link();
+  };
+  if ($("sizes")) $("sizes").onclick = e => { const b = e.target.closest("button"); if (!b) return; size = b.textContent; [...$("sizes").children].forEach(x => x.setAttribute("aria-pressed", x === b)); $("size-name").textContent = size; link(); };
+  $("more-title").textContent = "More " + cat[1].toLowerCase();
+  $("more-link").textContent = "See all"; $("more-link").href = catUrl(slug, "custom");
+  const same = TS_ITEMS.filter(i => i !== ts && customCat(i) === slug);
+  $("more").innerHTML = [...same.filter(i => i.best), ...same.filter(i => !i.best)].slice(0, 4).map(tsCard).join("");
+} else {
+  document.title = "Not found | Dirty Money";
+  chrome();
+  $("item").innerHTML = `<div class="info"><h1>We could not find that piece.</h1><p class="note">It may have been removed.</p><a class="btn solid" href="collection.html">See the drop</a> <a class="btn" href="custom.html">Custom Studio</a></div>`;
+  $("more-wrap").hidden = true;
+}
+const thumbs = document.querySelector(".thumbs");
+if (thumbs) thumbs.onclick = e => { const b = e.target.closest("button"); if (!b) return; $("big").src = b.dataset.src; $("big").alt = b.dataset.alt; $("big").classList.remove("sw"); void $("big").offsetWidth; $("big").classList.add("sw"); [...thumbs.children].forEach(x => x.setAttribute("aria-pressed", x === b)); };
+const units = $("units");
+if (units) units.onclick = e => { const b = e.target.closest("button"); if (!b) return; [...units.children].forEach(x => x.setAttribute("aria-pressed", x === b)); document.querySelectorAll(".chart").forEach(t => t.hidden = t.dataset.unit !== b.dataset.unit); };
+reveal();
+</script>
+</body>
+</html>

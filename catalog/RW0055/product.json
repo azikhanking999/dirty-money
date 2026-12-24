@@ -1,0 +1,160 @@
+{
+ "sku": "RW0055",
+ "handle": "rw0055",
+ "title": "Essential Heavyweight Drop-Shoulder Hoodie",
+ "brand": "Dirty Money",
+ "category": "Hoodies",
+ "sub": "Hoodies",
+ "kind": "tee",
+ "price": 36,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL",
+  "3XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "380 gsm",
+ "fit": "",
+ "base": "../catalog/RW0055/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 35.29,
+    "y": 36.86,
+    "w": 29.14,
+    "h": 21.14,
+    "widthIn": 15.0,
+    "heightIn": 10.9
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 35.29,
+    "y": 36.86,
+    "w": 29.14,
+    "h": 36.86,
+    "widthIn": 15.0,
+    "heightIn": 19.0
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 49.43,
+    "y": 33.29,
+    "w": 12.57,
+    "h": 52.29,
+    "widthIn": 3.7,
+    "heightIn": 15.4
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 43.71,
+    "y": 33.29,
+    "w": 12.57,
+    "h": 52.29,
+    "widthIn": 3.7,
+    "heightIn": 15.4
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#212021",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "MildApricot",
+   "name": "Mild Apricot",
+   "hex": "#e4ddc1",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/MildApricot-front.jpg",
+   "images": {
+    "front": "img/MildApricot-front.jpg",
+    "back": "img/MildApricot-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "NavyBlue",
+   "name": "Navy Blue",
+   "hex": "#1b1d25",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/NavyBlue-front.jpg",
+   "images": {
+    "front": "img/NavyBlue-front.jpg",
+    "back": "img/NavyBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

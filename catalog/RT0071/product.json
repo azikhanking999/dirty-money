@@ -1,0 +1,161 @@
+{
+ "sku": "RT0071",
+ "handle": "rt0071",
+ "title": "Essential Cotton Boxy T-Shirt",
+ "brand": "Dirty Money",
+ "category": "T-Shirts",
+ "sub": "T-Shirts",
+ "kind": "tee",
+ "price": 17,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "255 gsm",
+ "fit": "",
+ "base": "../catalog/RT0071/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 32.43,
+    "y": 30.0,
+    "w": 35.29,
+    "h": 41.43,
+    "widthIn": 15.3,
+    "heightIn": 17.9
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 32.43,
+    "y": 30.0,
+    "w": 35.29,
+    "h": 41.43,
+    "widthIn": 15.3,
+    "heightIn": 17.9
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#1e1e1e",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg"
+   }
+  },
+  {
+   "code": "White",
+   "name": "White",
+   "hex": "#eeeef0",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/White-front.jpg",
+   "images": {
+    "front": "img/White-front.jpg",
+    "back": "img/White-back.jpg"
+   }
+  },
+  {
+   "code": "OatGray",
+   "name": "Oat Gray",
+   "hex": "#dedfdd",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/OatGray-front.jpg",
+   "images": {
+    "front": "img/OatGray-front.jpg",
+    "back": "img/OatGray-back.jpg"
+   }
+  },
+  {
+   "code": "FlowerGray",
+   "name": "Flower Gray",
+   "hex": "#a7a7a7",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/FlowerGray-front.jpg",
+   "images": {
+    "front": "img/FlowerGray-front.jpg",
+    "back": "img/FlowerGray-back.jpg"
+   }
+  },
+  {
+   "code": "DarkGray",
+   "name": "Dark Gray",
+   "hex": "#2b2b2b",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/DarkGray-front.jpg",
+   "images": {
+    "front": "img/DarkGray-front.jpg",
+    "back": "img/DarkGray-back.jpg"
+   }
+  },
+  {
+   "code": "DarkGreen",
+   "name": "Dark Green",
+   "hex": "#303a29",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/DarkGreen-front.jpg",
+   "images": {
+    "front": "img/DarkGreen-front.jpg",
+    "back": "img/DarkGreen-back.jpg"
+   }
+  },
+  {
+   "code": "NavyBlue",
+   "name": "Navy Blue",
+   "hex": "#20252f",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/NavyBlue-front.jpg",
+   "images": {
+    "front": "img/NavyBlue-front.jpg",
+    "back": "img/NavyBlue-back.jpg"
+   }
+  }
+ ]
+}

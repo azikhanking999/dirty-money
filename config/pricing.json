@@ -1,0 +1,139 @@
+{
+ "_note": "Prices worked out 25 Dec 2026 from Tapstitch product pages (US delivery). Card fee, reprint and ad figures are assumptions.",
+ "currency": "USD",
+ "minQty": 1,
+ "maxQty": 99,
+ "discountTiers": [
+  {
+   "from": 1,
+   "pct": 0
+  },
+  {
+   "from": 5,
+   "pct": 8
+  },
+  {
+   "from": 10,
+   "pct": 12
+  },
+  {
+   "from": 25,
+   "pct": 18
+  }
+ ],
+ "discountAppliesTo": {
+  "blank": true,
+  "decoration": true,
+  "setup": false,
+  "sizeUpcharge": false
+ },
+ "methods": {
+  "dtg": {
+   "label": "DTG print",
+   "long": "Direct to garment print",
+   "blurb": "Ink printed straight into the fabric. Soft to the touch.",
+   "tiers": [
+    {
+     "key": "s",
+     "label": "Small",
+     "size": "Up to 5 x 5 in",
+     "w": 5,
+     "h": 5,
+     "price": 8,
+     "setup": 0
+    },
+    {
+     "key": "m",
+     "label": "Medium",
+     "size": "Up to 11 x 11 in",
+     "w": 11,
+     "h": 11,
+     "price": 12,
+     "setup": 0
+    },
+    {
+     "key": "l",
+     "label": "Large",
+     "size": "Up to 12 x 16 in",
+     "w": 12,
+     "h": 16,
+     "price": 15,
+     "setup": 0
+    },
+    {
+     "key": "xl",
+     "label": "Oversize",
+     "size": "Up to 15.7 x 20.5 in",
+     "w": 15.75,
+     "h": 20.5,
+     "price": 18,
+     "setup": 0
+    }
+   ]
+  },
+  "dtf": {
+   "label": "DTF print",
+   "long": "Direct to film print",
+   "blurb": "Printed film pressed onto the garment. Sharp, bright colour.",
+   "tiers": [
+    {
+     "key": "s",
+     "label": "Small",
+     "size": "Up to 5 x 5 in",
+     "w": 5,
+     "h": 5,
+     "price": 8,
+     "setup": 0
+    },
+    {
+     "key": "m",
+     "label": "Medium",
+     "size": "Up to 11 x 11 in",
+     "w": 11,
+     "h": 11,
+     "price": 12,
+     "setup": 0
+    },
+    {
+     "key": "l",
+     "label": "Large",
+     "size": "Up to 12 x 16 in",
+     "w": 12,
+     "h": 16,
+     "price": 15,
+     "setup": 0
+    },
+    {
+     "key": "xl",
+     "label": "Oversize",
+     "size": "Up to 15.7 x 20.5 in",
+     "w": 15.75,
+     "h": 20.5,
+     "price": 18,
+     "setup": 0
+    }
+   ]
+  },
+  "emb": {
+   "label": "Embroidery",
+   "long": "Embroidered text",
+   "blurb": "Stitched text on the front. Text only, up to 4 x 4 in.",
+   "textOnly": true,
+   "tiers": [
+    {
+     "key": "s",
+     "label": "Text",
+     "size": "Up to 4 x 4 in",
+     "w": 4,
+     "h": 4,
+     "price": 10,
+     "setup": 0
+    }
+   ]
+  }
+ },
+ "leadTime": {
+  "productionDays": 4,
+  "shippingDays": 8
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "sku": "RU0094",
+ "handle": "ru0094",
+ "title": "Snow Washed Crop Top",
+ "brand": "Dirty Money",
+ "category": "T-Shirts",
+ "sub": "T-Shirts",
+ "kind": "tee",
+ "price": 17,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "235 gsm",
+ "fit": "",
+ "base": "../catalog/RU0094/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 28.14,
+    "y": 35.57,
+    "w": 42.86,
+    "h": 37.86,
+    "widthIn": 10.2,
+    "heightIn": 9.0
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 26.86,
+    "y": 35.57,
+    "w": 45.71,
+    "h": 38.57,
+    "widthIn": 10.6,
+    "heightIn": 8.9
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#292929",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg"
+   }
+  }
+ ]
+}

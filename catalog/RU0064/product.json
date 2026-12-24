@@ -1,0 +1,159 @@
+{
+ "sku": "RU0064",
+ "handle": "ru0064",
+ "title": "Snow Washed Oversized Sweatshirt",
+ "brand": "Dirty Money",
+ "category": "Sweatshirts",
+ "sub": "Sweatshirts",
+ "kind": "tee",
+ "price": 36,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "360 gsm",
+ "fit": "",
+ "base": "../catalog/RU0064/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 33.43,
+    "y": 26.71,
+    "w": 33.0,
+    "h": 43.86,
+    "widthIn": 14.9,
+    "heightIn": 19.8
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 33.43,
+    "y": 26.71,
+    "w": 33.0,
+    "h": 43.86,
+    "widthIn": 14.9,
+    "heightIn": 19.8
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 50.86,
+    "y": 30.0,
+    "w": 13.86,
+    "h": 55.57,
+    "widthIn": 3.9,
+    "heightIn": 15.4
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 38.43,
+    "y": 30.0,
+    "w": 13.86,
+    "h": 55.57,
+    "widthIn": 3.9,
+    "heightIn": 15.4
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#3a3c3d",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LightApricot",
+   "name": "Light Apricot",
+   "hex": "#f7efe1",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/LightApricot-front.jpg",
+   "images": {
+    "front": "img/LightApricot-front.jpg",
+    "back": "img/LightApricot-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LightGray",
+   "name": "Light Gray",
+   "hex": "#c0c1be",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/LightGray-front.jpg",
+   "images": {
+    "front": "img/LightGray-front.jpg",
+    "back": "img/LightGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

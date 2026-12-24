@@ -1,0 +1,216 @@
+{
+ "sku": "R00227",
+ "handle": "r00227",
+ "title": "Heavyweight Earth Tone T-Shirt",
+ "brand": "Dirty Money",
+ "category": "T-Shirts",
+ "sub": "T-Shirts",
+ "kind": "tee",
+ "price": 19,
+ "min": 1,
+ "sizes": [
+  "XS",
+  "S",
+  "M",
+  "L",
+  "XL",
+  "XXL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "305 gsm",
+ "fit": "",
+ "base": "../catalog/R00227/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 31.43,
+    "y": 25.71,
+    "w": 37.0,
+    "h": 48.71,
+    "widthIn": 14.8,
+    "heightIn": 19.5
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 31.57,
+    "y": 25.71,
+    "w": 37.14,
+    "h": 48.86,
+    "widthIn": 14.8,
+    "heightIn": 19.5
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 45.71,
+    "y": 30.57,
+    "w": 16.43,
+    "h": 16.43,
+    "widthIn": 4.6,
+    "heightIn": 4.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 38.14,
+    "y": 30.57,
+    "w": 16.43,
+    "h": 16.43,
+    "widthIn": 4.6,
+    "heightIn": 4.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#000000",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "White",
+   "name": "White",
+   "hex": "#ffffff",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/White-front.jpg",
+   "images": {
+    "front": "img/White-front.jpg",
+    "back": "img/White-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "OatGray",
+   "name": "Oat Gray",
+   "hex": "#f1ede9",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/OatGray-front.jpg",
+   "images": {
+    "front": "img/OatGray-front.jpg",
+    "back": "img/OatGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "MilkTea",
+   "name": "Milk Tea",
+   "hex": "#f7e7c6",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/MilkTea-front.jpg",
+   "images": {
+    "front": "img/MilkTea-front.jpg",
+    "back": "img/MilkTea-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Navy",
+   "name": "Navy",
+   "hex": "#000b26",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Navy-front.jpg",
+   "images": {
+    "front": "img/Navy-front.jpg",
+    "back": "img/Navy-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "BlackishGreen",
+   "name": "Blackish Green",
+   "hex": "#001906",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/BlackishGreen-front.jpg",
+   "images": {
+    "front": "img/BlackishGreen-front.jpg",
+    "back": "img/BlackishGreen-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "CarbonGray",
+   "name": "Carbon Gray",
+   "hex": "#1a1b1d",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/CarbonGray-front.jpg",
+   "images": {
+    "front": "img/CarbonGray-front.jpg",
+    "back": "img/CarbonGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

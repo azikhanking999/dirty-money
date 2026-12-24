@@ -1,0 +1,101 @@
+{
+ "sku": "RB0003",
+ "handle": "rb0003",
+ "title": "French Terry Boxy Tank Top",
+ "brand": "Dirty Money",
+ "category": "Denim",
+ "sub": "Denim",
+ "kind": "tee",
+ "price": 24,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "340 gsm",
+ "fit": "",
+ "base": "../catalog/RB0003/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 30.71,
+    "y": 28.86,
+    "w": 36.14,
+    "h": 40.71,
+    "widthIn": 14.1,
+    "heightIn": 15.9
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 31.86,
+    "y": 28.86,
+    "w": 35.0,
+    "h": 40.0,
+    "widthIn": 14.0,
+    "heightIn": 16.0
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#050506",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg"
+   }
+  },
+  {
+   "code": "Gray",
+   "name": "Gray",
+   "hex": "#848182",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Gray-front.jpg",
+   "images": {
+    "front": "img/Gray-front.jpg",
+    "back": "img/Gray-back.jpg"
+   }
+  }
+ ]
+}

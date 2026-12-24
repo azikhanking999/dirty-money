@@ -1,0 +1,384 @@
+{
+ "sku": "R00037",
+ "handle": "r00037",
+ "title": "Snow Washed Oversized Cotton T-Shirt",
+ "brand": "Dirty Money",
+ "category": "T-Shirts",
+ "sub": "T-Shirts",
+ "kind": "tee",
+ "price": 18,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL",
+  "3XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "250 gsm",
+ "fit": "",
+ "base": "../catalog/R00037/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 31.57,
+    "y": 25.86,
+    "w": 36.57,
+    "h": 48.57,
+    "widthIn": 14.7,
+    "heightIn": 19.5
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 31.71,
+    "y": 25.86,
+    "w": 36.57,
+    "h": 48.57,
+    "widthIn": 14.7,
+    "heightIn": 19.5
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 45.0,
+    "y": 29.86,
+    "w": 17.29,
+    "h": 17.29,
+    "widthIn": 4.5,
+    "heightIn": 4.5
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 37.57,
+    "y": 29.86,
+    "w": 17.29,
+    "h": 17.29,
+    "widthIn": 4.5,
+    "heightIn": 4.5
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#000000",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "WaterBlue",
+   "name": "Water Blue",
+   "hex": "#c7f4e7",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/WaterBlue-front.jpg",
+   "images": {
+    "front": "img/WaterBlue-front.jpg",
+    "back": "img/WaterBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Apricot",
+   "name": "Apricot",
+   "hex": "#e4d6c4",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/Apricot-front.jpg",
+   "images": {
+    "front": "img/Apricot-front.jpg",
+    "back": "img/Apricot-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LightGray",
+   "name": "Light Gray",
+   "hex": "#a8aea5",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/LightGray-front.jpg",
+   "images": {
+    "front": "img/LightGray-front.jpg",
+    "back": "img/LightGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "BeanGreen",
+   "name": "Bean Green",
+   "hex": "#7b9f76",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/BeanGreen-front.jpg",
+   "images": {
+    "front": "img/BeanGreen-front.jpg",
+    "back": "img/BeanGreen-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LightPurple",
+   "name": "Light Purple",
+   "hex": "#b6afdc",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/LightPurple-front.jpg",
+   "images": {
+    "front": "img/LightPurple-front.jpg",
+    "back": "img/LightPurple-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Orange",
+   "name": "Orange",
+   "hex": "#f66f41",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/Orange-front.jpg",
+   "images": {
+    "front": "img/Orange-front.jpg",
+    "back": "img/Orange-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "RoseRed",
+   "name": "Rose Red",
+   "hex": "#e56e9c",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/RoseRed-front.jpg",
+   "images": {
+    "front": "img/RoseRed-front.jpg",
+    "back": "img/RoseRed-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Red",
+   "name": "Red",
+   "hex": "#77474c",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Red-front.jpg",
+   "images": {
+    "front": "img/Red-front.jpg",
+    "back": "img/Red-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LightBlue",
+   "name": "Light Blue",
+   "hex": "#4180d6",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/LightBlue-front.jpg",
+   "images": {
+    "front": "img/LightBlue-front.jpg",
+    "back": "img/LightBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LightBrown",
+   "name": "Light Brown",
+   "hex": "#a87a4a",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/LightBrown-front.jpg",
+   "images": {
+    "front": "img/LightBrown-front.jpg",
+    "back": "img/LightBrown-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "BlueJeans",
+   "name": "Blue Jeans",
+   "hex": "#7c9db2",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/BlueJeans-front.jpg",
+   "images": {
+    "front": "img/BlueJeans-front.jpg",
+    "back": "img/BlueJeans-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "DarkBlue",
+   "name": "Dark Blue",
+   "hex": "#284d84",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/DarkBlue-front.jpg",
+   "images": {
+    "front": "img/DarkBlue-front.jpg",
+    "back": "img/DarkBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "PurpleHaze",
+   "name": "Purple Haze",
+   "hex": "#42376e",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/PurpleHaze-front.jpg",
+   "images": {
+    "front": "img/PurpleHaze-front.jpg",
+    "back": "img/PurpleHaze-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "DarkGreen",
+   "name": "Dark Green",
+   "hex": "#2e5d4e",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/DarkGreen-front.jpg",
+   "images": {
+    "front": "img/DarkGreen-front.jpg",
+    "back": "img/DarkGreen-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "GrayGreen",
+   "name": "Gray Green",
+   "hex": "#6c5f3a",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/GrayGreen-front.jpg",
+   "images": {
+    "front": "img/GrayGreen-front.jpg",
+    "back": "img/GrayGreen-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "PirateGray",
+   "name": "Pirate Gray",
+   "hex": "#404040",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/PirateGray-front.jpg",
+   "images": {
+    "front": "img/PirateGray-front.jpg",
+    "back": "img/PirateGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "RoyalBlue",
+   "name": "Royal Blue",
+   "hex": "#2a3a51",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/RoyalBlue-front.jpg",
+   "images": {
+    "front": "img/RoyalBlue-front.jpg",
+    "back": "img/RoyalBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "KhakiAsh",
+   "name": "Khaki Ash",
+   "hex": "#bfbaa3",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/KhakiAsh-front.jpg",
+   "images": {
+    "front": "img/KhakiAsh-front.jpg",
+    "back": "img/KhakiAsh-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

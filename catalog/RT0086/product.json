@@ -1,0 +1,173 @@
+{
+ "sku": "RT0086",
+ "handle": "rt0086",
+ "title": "Unisex Oversized T-Shirt",
+ "brand": "Dirty Money",
+ "category": "T-Shirts",
+ "sub": "T-Shirts",
+ "kind": "tee",
+ "price": 15,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "300 gsm",
+ "fit": "",
+ "base": "../catalog/RT0086/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 31.0,
+    "y": 26.43,
+    "w": 35.86,
+    "h": 47.43,
+    "widthIn": 14.8,
+    "heightIn": 19.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 31.0,
+    "y": 26.43,
+    "w": 35.86,
+    "h": 47.43,
+    "widthIn": 14.8,
+    "heightIn": 19.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 45.14,
+    "y": 29.43,
+    "w": 17.43,
+    "h": 17.43,
+    "widthIn": 4.7,
+    "heightIn": 4.7
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 37.43,
+    "y": 29.43,
+    "w": 17.43,
+    "h": 17.43,
+    "widthIn": 4.7,
+    "heightIn": 4.7
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#1b1b1b",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "White",
+   "name": "White",
+   "hex": "#f1f1ef",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/White-front.jpg",
+   "images": {
+    "front": "img/White-front.jpg",
+    "back": "img/White-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "MildApricot",
+   "name": "Mild Apricot",
+   "hex": "#ece2cf",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/MildApricot-front.jpg",
+   "images": {
+    "front": "img/MildApricot-front.jpg",
+    "back": "img/MildApricot-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "NavyBlue",
+   "name": "Navy Blue",
+   "hex": "#1d242d",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/NavyBlue-front.jpg",
+   "images": {
+    "front": "img/NavyBlue-front.jpg",
+    "back": "img/NavyBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

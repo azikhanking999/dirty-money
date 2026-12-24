@@ -1,0 +1,146 @@
+{
+ "sku": "R00104",
+ "handle": "r00104",
+ "title": "Snow Washed Loose Cotton Hoodie",
+ "brand": "Dirty Money",
+ "category": "Hoodies",
+ "sub": "Hoodies",
+ "kind": "tee",
+ "price": 48,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL",
+  "3XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "420 gsm",
+ "fit": "",
+ "base": "../catalog/R00104/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 35.43,
+    "y": 39.71,
+    "w": 29.14,
+    "h": 21.43,
+    "widthIn": 14.7,
+    "heightIn": 10.8
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 35.43,
+    "y": 39.71,
+    "w": 29.14,
+    "h": 38.29,
+    "widthIn": 14.8,
+    "heightIn": 19.4
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 49.29,
+    "y": 39.29,
+    "w": 12.29,
+    "h": 49.43,
+    "widthIn": 3.6,
+    "heightIn": 14.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 43.86,
+    "y": 39.29,
+    "w": 12.29,
+    "h": 49.43,
+    "widthIn": 3.6,
+    "heightIn": 14.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "BlackBeauty",
+   "name": "Black Beauty",
+   "hex": "#030303",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/BlackBeauty-front.jpg",
+   "images": {
+    "front": "img/BlackBeauty-front.jpg",
+    "back": "img/BlackBeauty-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "DarkGray",
+   "name": "Dark Gray",
+   "hex": "#1b0a05",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/DarkGray-front.jpg",
+   "images": {
+    "front": "img/DarkGray-front.jpg",
+    "back": "img/DarkGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

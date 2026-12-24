@@ -1,0 +1,160 @@
+{
+ "sku": "RW0063",
+ "handle": "rw0063",
+ "title": "Quarter-Zip Drop Shoulder Sweatshirt",
+ "brand": "Dirty Money",
+ "category": "Sweatshirts",
+ "sub": "Sweatshirts",
+ "kind": "tee",
+ "price": 34,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL",
+  "3XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "320 gsm",
+ "fit": "",
+ "base": "../catalog/RW0063/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 33.71,
+    "y": 25.0,
+    "w": 32.43,
+    "h": 30.0,
+    "widthIn": 12.2,
+    "heightIn": 11.2
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 32.0,
+    "y": 25.0,
+    "w": 36.0,
+    "h": 47.57,
+    "widthIn": 13.5,
+    "heightIn": 17.8
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 50.86,
+    "y": 35.29,
+    "w": 9.71,
+    "h": 50.86,
+    "widthIn": 2.8,
+    "heightIn": 14.7
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 45.29,
+    "y": 35.29,
+    "w": 9.71,
+    "h": 50.86,
+    "widthIn": 2.8,
+    "heightIn": 14.7
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTF",
+  "DTG"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#161618",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LightGray",
+   "name": "Light Gray",
+   "hex": "#e4ddcd",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/LightGray-front.jpg",
+   "images": {
+    "front": "img/LightGray-front.jpg",
+    "back": "img/LightGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "FlowerGray",
+   "name": "Flower Gray",
+   "hex": "#cdcdcb",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/FlowerGray-front.jpg",
+   "images": {
+    "front": "img/FlowerGray-front.jpg",
+    "back": "img/FlowerGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

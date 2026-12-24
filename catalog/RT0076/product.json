@@ -1,0 +1,201 @@
+{
+ "sku": "RT0076",
+ "handle": "rt0076",
+ "title": "Mineral Wash Boxy Cotton T-Shirt",
+ "brand": "Dirty Money",
+ "category": "T-Shirts",
+ "sub": "T-Shirts",
+ "kind": "tee",
+ "price": 19,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "275 gsm",
+ "fit": "",
+ "base": "../catalog/RT0076/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 34.14,
+    "y": 31.14,
+    "w": 31.86,
+    "h": 40.0,
+    "widthIn": 14.9,
+    "heightIn": 18.7
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 34.0,
+    "y": 31.14,
+    "w": 31.86,
+    "h": 40.0,
+    "widthIn": 14.9,
+    "heightIn": 18.7
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 46.43,
+    "y": 32.29,
+    "w": 14.71,
+    "h": 14.71,
+    "widthIn": 4.6,
+    "heightIn": 4.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 38.86,
+    "y": 32.29,
+    "w": 14.71,
+    "h": 14.71,
+    "widthIn": 4.6,
+    "heightIn": 4.6
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#363639",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LightGray",
+   "name": "Light Gray",
+   "hex": "#a1a8b0",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/LightGray-front.jpg",
+   "images": {
+    "front": "img/LightGray-front.jpg",
+    "back": "img/LightGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LightApricot",
+   "name": "Light Apricot",
+   "hex": "#e6d9c9",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/LightApricot-front.jpg",
+   "images": {
+    "front": "img/LightApricot-front.jpg",
+    "back": "img/LightApricot-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "SkyBlue",
+   "name": "Sky Blue",
+   "hex": "#add2ee",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/SkyBlue-front.jpg",
+   "images": {
+    "front": "img/SkyBlue-front.jpg",
+    "back": "img/SkyBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "BlackishGreen",
+   "name": "Blackish Green",
+   "hex": "#346a5c",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/BlackishGreen-front.jpg",
+   "images": {
+    "front": "img/BlackishGreen-front.jpg",
+    "back": "img/BlackishGreen-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "RoyalBlue",
+   "name": "Royal Blue",
+   "hex": "#2c354d",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/RoyalBlue-front.jpg",
+   "images": {
+    "front": "img/RoyalBlue-front.jpg",
+    "back": "img/RoyalBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "sku": "R00285",
+ "handle": "r00285",
+ "title": "Vintage Washed Frayed Fleece Hoodie",
+ "brand": "Dirty Money",
+ "category": "Hoodies",
+ "sub": "Hoodies",
+ "kind": "tee",
+ "price": 40,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtf"
+ ],
+ "material": "360 gsm",
+ "fit": "",
+ "base": "../catalog/R00285/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 34.57,
+    "y": 38.14,
+    "w": 31.29,
+    "h": 22.0,
+    "widthIn": 15.2,
+    "heightIn": 10.7
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 34.0,
+    "y": 38.14,
+    "w": 31.29,
+    "h": 39.29,
+    "widthIn": 15.2,
+    "heightIn": 19.0
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 50.86,
+    "y": 32.57,
+    "w": 9.43,
+    "h": 53.43,
+    "widthIn": 2.6,
+    "heightIn": 14.7
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 45.14,
+    "y": 32.57,
+    "w": 9.43,
+    "h": 53.43,
+    "widthIn": 2.6,
+    "heightIn": 14.7
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#191919",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

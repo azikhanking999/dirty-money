@@ -1,0 +1,159 @@
+{
+ "sku": "RW0066",
+ "handle": "rw0066",
+ "title": "Essential Boxy Heavyweight Drop-Shoulder Hoodie",
+ "brand": "Dirty Money",
+ "category": "Hoodies",
+ "sub": "Hoodies",
+ "kind": "tee",
+ "price": 45,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "430 gsm",
+ "fit": "",
+ "base": "../catalog/RW0066/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 32.43,
+    "y": 39.71,
+    "w": 34.57,
+    "h": 22.57,
+    "widthIn": 15.2,
+    "heightIn": 9.9
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 32.43,
+    "y": 39.71,
+    "w": 34.57,
+    "h": 37.43,
+    "widthIn": 15.2,
+    "heightIn": 16.5
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 50.57,
+    "y": 36.86,
+    "w": 10.0,
+    "h": 48.14,
+    "widthIn": 2.9,
+    "heightIn": 13.9
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 45.29,
+    "y": 36.86,
+    "w": 10.0,
+    "h": 48.14,
+    "widthIn": 2.9,
+    "heightIn": 13.9
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTF",
+  "DTG"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#1d1c21",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "MediumGray",
+   "name": "Medium Gray",
+   "hex": "#bab8b9",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/MediumGray-front.jpg",
+   "images": {
+    "front": "img/MediumGray-front.jpg",
+    "back": "img/MediumGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "NavyBlue",
+   "name": "Navy Blue",
+   "hex": "#252c40",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/NavyBlue-front.jpg",
+   "images": {
+    "front": "img/NavyBlue-front.jpg",
+    "back": "img/NavyBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

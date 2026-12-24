@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom Studio | Dirty Money</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shop.css">
+<link rel="stylesheet" href="nav.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<nav id="nav"></nav>
+
+<header class="mast">
+  <div class="word"><span>Custom Studio</span></div>
+  <div class="rule"></div>
+  <div class="meta up">
+    <span>Your artwork</span>
+    <p>Print your own artwork on a blank tee, hoodie, sweatshirt or pair of pants. We check your file and send a mockup before anything is printed.</p>
+    <span class="r">No minimum</span>
+  </div>
+</header>
+
+<section class="split">
+  <div class="copy">
+    <span class="up">From one piece</span>
+    <h1>Print your<br>own design.</h1>
+    <p class="stats up" id="stats"></p>
+    <div class="btns"><a class="btn solid" href="studio.html?sku=RT0080">Open the studio</a><a class="btn" href="custom.html">Browse every garment</a></div>
+  </div>
+  <div class="shots" id="shots"></div>
+</section>
+
+<div class="ticker up" aria-hidden="true"><div id="tick"></div></div>
+
+<section class="say rv" id="say"><p>Pick a garment, place your artwork and approve the mockup. Then we print it. One piece is enough.</p></section>
+
+<section id="weights">
+  <div class="head rv"><h2>Pick your<br>weight.</h2><p>GSM is grams per square metre. The higher the number, the heavier and thicker the garment feels.</p></div>
+  <div class="weights" id="weight-row"></div>
+</section>
+
+<section id="cats-home">
+  <div class="head rv"><h2>Choose a<br>garment.</h2><p>Every garment shows its fabric weight, colours and price with one print.</p></div>
+  <div class="tiles" id="tiles"></div>
+</section>
+
+<section id="ready">
+  <div class="head rv"><h2>Open in<br>the studio.</h2><p>Every garment opens in the design studio. Upload your art, place it and see the price as you go.</p></div>
+  <div class="grid" id="ready-grid"></div>
+</section>
+
+<section class="pair" id="pair">
+  <div class="head rv"><h2>Blank,<br>then yours.</h2><p>The same black tee twice: blank, then with one of our designs printed on it.</p></div>
+  <div class="pair-row">
+    <figure class="rv"><img loading="lazy" decoding="async" src="../catalog/RT0080/img/t/Black-flat_front.jpg" alt="A blank black boxy tee"><figcaption class="up">Blank</figcaption></figure>
+    <figure class="rv"><img loading="lazy" decoding="async" src="img/crown-black.webp" alt="The same style of tee with a printed design"><figcaption class="up">Printed</figcaption></figure>
+  </div>
+</section>
+
+<section class="tools-list" id="studio-does">
+  <div class="head rv"><h2>Inside<br>the studio.</h2><p><a class="link" href="studio.html?sku=RT0080">Open the studio</a></p></div>
+  <ol>
+    <li class="rv"><i>01</i><h3>Upload your art</h3><p>Add your own image and place it on the front or the back.</p></li>
+    <li class="rv"><i>02</i><h3>Add text or art</h3><p>Type your own words, or pick from the art library.</p></li>
+    <li class="rv"><i>03</i><h3>Choose colours and sizes</h3><p>Pick the garment colour and how many of each size.</p></li>
+    <li class="rv"><i>04</i><h3>Preview and price</h3><p>See each print position and the price before you add to bag.</p></li>
+  </ol>
+</section>
+
+<section id="fast">
+  <div class="head rv"><h2>More<br>blanks.</h2><p>Some of the other garments you can print on. <a class="link" href="custom.html">See every garment</a></p></div>
+  <div class="scroller" id="fast-row"></div>
+</section>
+
+<section class="steps" id="how">
+  <div class="rv"><i>01</i><h3>Design</h3><p>Choose a piece, upload your art and place it.</p></div>
+  <div class="rv"><i>02</i><h3>We check it</h3><p>We make your file print ready and send you a mockup.</p></div>
+  <div class="rv"><i>03</i><h3>You approve</h3><p>Nothing is printed until you say yes.</p></div>
+  <div class="rv"><i>04</i><h3>It ships</h3><p>We print it and ship it to you in the USA.</p></div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="head rv"><h2>Questions.</h2></div>
+  <div class="folds">
+    <details><summary>How does a custom order work?</summary><div><p>You place your artwork in the studio. We make the file print ready and send you a mockup. Nothing is printed until you approve it.</p></div></details>
+    <details><summary>Is there a minimum order?</summary><div><p>No. You can order a single piece.</p></div></details>
+    <details><summary>How is my design applied?</summary><div><p>Your artwork is printed on the garment. Each garment page lists the print methods it takes.</p></div></details>
+    <details><summary>How long does it take?</summary><div><p>Every piece is printed after you approve the mockup. Each garment page shows its estimated delivery time.</p></div></details>
+    <details><summary>Where do you ship?</summary><div><p>In the USA only for now.</p></div></details>
+    <details><summary>Is there a discount for more than one piece?</summary><div><p>Yes. Any two pieces in one order take $10 off.</p></div></details>
+  </div>
+</section>
+
+<section class="custom cross">
+  <div class="head rv"><h2>Drop 01.</h2><div><p>Rather wear our artwork? Drop 01 is our own designs on the same garments.</p><div class="btns"><a class="btn fill" href="index.html">Go to Drop Collections</a></div></div></div>
+</section>
+
+<footer id="foot"></footer>
+
+<script src="prices.js"></script>
+<script src="shop.js"></script>
+<script src="items.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const track = ["No minimum order", "File checked by a person", "You approve a mockup first", "Printed when you order", "Ships in the USA", "Any two pieces, $10 off"].map(t => `<span>${t}</span>`).join("");
+$("tick").innerHTML = track + track;
+const best = TS_ITEMS.filter(i => i.best && i.model);
+$("shots").innerHTML = [best.find(i => customCat(i) === "hoodies"), best.find(i => customCat(i) === "t-shirts"), best.find(i => customCat(i) === "sweatshirts")].filter(Boolean)
+  .map(i => `<a href="${itemUrl(i)}"><img src="img/ts/${i.s}-b.jpg" alt="${i.n} worn by a model">${gsmTag(i.gsm)}</a>`).join("");
+$("say").firstElementChild.innerHTML = $("say").textContent.trim().split(" ").map((w, n) => `<span style="--i:${n}">${w}</span>`).join(" ");
+$("weight-row").innerHTML = WEIGHTS.map(([key, name, low, high, note]) => { const list = TS_ITEMS.filter(i => +i.gsm >= low && +i.gsm <= high); return list.length ? `<a class="rv" href="custom.html?w=${key}"><span class="up">${name}</span><b>${Math.min(...list.map(i => +i.gsm))}<small>to</small>${Math.max(...list.map(i => +i.gsm))}</b><span class="up">gsm</span><p>${note}</p><span class="up foot">${list.length} garments · from $${Math.min(...list.map(i => i.p))}</span></a>` : ""; }).join("");
+$("stats").innerHTML = `<span><b>${TS_ITEMS.length}</b> garments</span><span><b>${CUSTOM_CATS.length}</b> categories</span><span><b>$${Math.min(...TS_ITEMS.map(i => i.p))}</b> lowest price</span><span><b>1</b> piece minimum</span>`;
+$("tiles").innerHTML = CUSTOM_CATS.map(([slug, name]) => {
+  const found = TS_ITEMS.filter(i => customCat(i) === slug), pick = found.find(i => i.best && i.model) || found.find(i => i.model) || found[0];
+  return pick ? `<a class="tile rv" href="${catUrl(slug, "custom")}"><figure><img loading="lazy" decoding="async" src="img/ts/${pick.s}-b.jpg" alt="${name}"></figure><h3>${name}</h3><span class="up">${found.length} garments</span></a>` : "";
+}).join("");
+const picks = ["RT0080", "RW0016", "R00368", "R00281"].map(k => TS_ITEMS.find(i => i.k === k)).filter(Boolean);
+$("ready-grid").innerHTML = picks.map(tsCard).join("");
+$("fast-row").innerHTML = TS_ITEMS.filter(i => i.best && !picks.includes(i)).slice(0, 12).map(tsCard).join("");
+chrome("custom");
+</script>
+</body>
+</html>

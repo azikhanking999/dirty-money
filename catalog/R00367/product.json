@@ -1,0 +1,130 @@
+{
+ "sku": "R00367",
+ "handle": "r00367",
+ "title": "Vintage Washed Long Sleeve T-Shirt",
+ "brand": "Dirty Money",
+ "category": "T-Shirts",
+ "sub": "T-Shirts",
+ "kind": "tee",
+ "price": 30,
+ "min": 1,
+ "sizes": [
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "310 gsm",
+ "fit": "",
+ "base": "../catalog/R00367/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 31.29,
+    "y": 23.43,
+    "w": 39.0,
+    "h": 51.0,
+    "widthIn": 15.2,
+    "heightIn": 19.8
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 31.14,
+    "y": 23.43,
+    "w": 38.0,
+    "h": 49.71,
+    "widthIn": 15.2,
+    "heightIn": 19.9
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 51.14,
+    "y": 40.71,
+    "w": 8.71,
+    "h": 45.86,
+    "widthIn": 2.8,
+    "heightIn": 15.0
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 45.57,
+    "y": 40.71,
+    "w": 8.71,
+    "h": 45.86,
+    "widthIn": 2.8,
+    "heightIn": 15.0
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "VintageBlack",
+   "name": "Vintage Black",
+   "hex": "#090000",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/VintageBlack-front.jpg",
+   "images": {
+    "front": "img/VintageBlack-front.jpg",
+    "back": "img/VintageBlack-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "sku": "RU0003",
+ "handle": "ru0003",
+ "title": "Drop Shoulder Cotton T-Shirt",
+ "brand": "Dirty Money",
+ "category": "T-Shirts",
+ "sub": "T-Shirts",
+ "kind": "tee",
+ "price": 12,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL",
+  "3XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "250 gsm",
+ "fit": "",
+ "base": "../catalog/RU0003/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 29.14,
+    "y": 21.71,
+    "w": 42.71,
+    "h": 56.14,
+    "widthIn": 14.7,
+    "heightIn": 19.3
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 29.71,
+    "y": 21.71,
+    "w": 40.86,
+    "h": 53.57,
+    "widthIn": 14.7,
+    "heightIn": 19.3
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 45.43,
+    "y": 30.43,
+    "w": 16.43,
+    "h": 16.43,
+    "widthIn": 4.0,
+    "heightIn": 4.0
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 38.0,
+    "y": 30.43,
+    "w": 16.43,
+    "h": 16.43,
+    "widthIn": 4.0,
+    "heightIn": 4.0
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTG",
+  "DTF"
+ ],
+ "colours": [
+  {
+   "code": "ClasicBlack",
+   "name": "Clasic Black",
+   "hex": "#141414",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/ClasicBlack-front.jpg",
+   "images": {
+    "front": "img/ClasicBlack-front.jpg",
+    "back": "img/ClasicBlack-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "SolidWhite",
+   "name": "Solid White",
+   "hex": "#f9f9fa",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/SolidWhite-front.jpg",
+   "images": {
+    "front": "img/SolidWhite-front.jpg",
+    "back": "img/SolidWhite-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "SilverBirch",
+   "name": "Silver Birch",
+   "hex": "#cecdc1",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/SilverBirch-front.jpg",
+   "images": {
+    "front": "img/SilverBirch-front.jpg",
+    "back": "img/SilverBirch-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "CarbonGrey",
+   "name": "Carbon Grey",
+   "hex": "#404445",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/CarbonGrey-front.jpg",
+   "images": {
+    "front": "img/CarbonGrey-front.jpg",
+    "back": "img/CarbonGrey-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "sku": "RW0046",
+ "handle": "rw0046",
+ "title": "Snow Wash Fleece Oversize Hoodie",
+ "brand": "Dirty Money",
+ "category": "Hoodies",
+ "sub": "Hoodies",
+ "kind": "tee",
+ "price": 47,
+ "min": 1,
+ "sizes": [
+  "S",
+  "M",
+  "L",
+  "XL",
+  "2XL"
+ ],
+ "upcharges": {},
+ "methods": [
+  "dtg",
+  "dtf"
+ ],
+ "material": "355 gsm",
+ "fit": "",
+ "base": "../catalog/RW0046/",
+ "imageSize": [
+  1200,
+  1200
+ ],
+ "views": [
+  {
+   "key": "front",
+   "label": "Front",
+   "image": "front",
+   "area": {
+    "x": 34.29,
+    "y": 37.0,
+    "w": 30.57,
+    "h": 23.86,
+    "widthIn": 15.0,
+    "heightIn": 11.7
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "back",
+   "label": "Back",
+   "image": "back",
+   "area": {
+    "x": 34.29,
+    "y": 37.0,
+    "w": 30.57,
+    "h": 38.29,
+    "widthIn": 15.0,
+    "heightIn": 18.7
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   }
+  },
+  {
+   "key": "left_sleeve",
+   "label": "Left sleeve",
+   "image": "left_sleeve",
+   "area": {
+    "x": 50.29,
+    "y": 39.57,
+    "w": 10.86,
+    "h": 46.29,
+    "widthIn": 3.5,
+    "heightIn": 15.1
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  },
+  {
+   "key": "right_sleeve",
+   "label": "Right sleeve",
+   "image": "right_sleeve",
+   "area": {
+    "x": 44.71,
+    "y": 39.57,
+    "w": 10.86,
+    "h": 46.29,
+    "widthIn": 3.5,
+    "heightIn": 15.1
+   },
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 100
+   },
+   "maxTier": "m"
+  }
+ ],
+ "chest": false,
+ "printMethods": [
+  "DTF",
+  "DTG"
+ ],
+ "colours": [
+  {
+   "code": "Black",
+   "name": "Black",
+   "hex": "#3a3939",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Black-front.jpg",
+   "images": {
+    "front": "img/Black-front.jpg",
+    "back": "img/Black-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "MildApricot",
+   "name": "Mild Apricot",
+   "hex": "#e0d9d3",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/MildApricot-front.jpg",
+   "images": {
+    "front": "img/MildApricot-front.jpg",
+    "back": "img/MildApricot-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LightGray",
+   "name": "Light Gray",
+   "hex": "#cecdd0",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/LightGray-front.jpg",
+   "images": {
+    "front": "img/LightGray-front.jpg",
+    "back": "img/LightGray-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "LakeBlue",
+   "name": "Lake blue",
+   "hex": "#afd6e0",
+   "dark": false,
+   "designable": true,
+   "thumb": "img/s/LakeBlue-front.jpg",
+   "images": {
+    "front": "img/LakeBlue-front.jpg",
+    "back": "img/LakeBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "RoyalBlue",
+   "name": "Royal Blue",
+   "hex": "#6d7383",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/RoyalBlue-front.jpg",
+   "images": {
+    "front": "img/RoyalBlue-front.jpg",
+    "back": "img/RoyalBlue-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "Red",
+   "name": "Red",
+   "hex": "#d93f4e",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/Red-front.jpg",
+   "images": {
+    "front": "img/Red-front.jpg",
+    "back": "img/Red-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  },
+  {
+   "code": "DarkGreen",
+   "name": "Dark Green",
+   "hex": "#225e43",
+   "dark": true,
+   "designable": true,
+   "thumb": "img/s/DarkGreen-front.jpg",
+   "images": {
+    "front": "img/DarkGreen-front.jpg",
+    "back": "img/DarkGreen-back.jpg",
+    "left_sleeve": "img/left_sleeve.jpg",
+    "right_sleeve": "img/right_sleeve.jpg"
+   }
+  }
+ ]
+}

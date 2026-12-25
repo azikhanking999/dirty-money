@@ -160,6 +160,7 @@ clip-path:polygon(0 0,0 0,0 100%,0 100%);transition:clip-path .5s cubic-bezier(.
 .custom .btn{color:var(--bone)}
 .custom .btn.fill{color:#121110;background:#f7f4ef;border-color:#f7f4ef}
 :root[data-theme=dark] .custom .btn{color:var(--ink)}
+:root[data-theme=dark] .custom .btn.fill{color:#121110}
 .tiles,.scroller{display:grid;grid-auto-flow:column;gap:clamp(8px,1.2vw,20px);overflow-x:auto;padding:10px var(--pad) 24px;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:currentColor transparent}
 .tiles{grid-auto-columns:clamp(200px,22vw,320px)}
 .scroller{grid-auto-columns:clamp(210px,23vw,330px)}

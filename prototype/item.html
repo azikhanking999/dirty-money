@@ -44,7 +44,7 @@ function sizeChart(code){
 const sizeRow = list => `<div class="pick"><div class="up"><span>Size</span><span id="size-name"></span></div><div class="sizes" id="sizes">${list.map(s => `<button type="button" aria-pressed="false">${esc(s)}</button>`).join("")}</div></div>`;
 
 const piece = q.has("d") ? ITEMS[+q.get("d")] : null;
-const ts = piece ? TS_ITEMS.find(i => i.k === piece[4]) : TS_ITEMS.find(i => i.s === q.get("s"));
+const ts = piece ? TS_ITEMS.find(i => i.k === piece[4]) || EXTRA[piece[4]] : TS_ITEMS.find(i => i.s === q.get("s"));
 
 if (piece) {
   /* ----- one of our own designs: pick a size, add to bag ----- */
@@ -52,7 +52,10 @@ if (piece) {
   document.title = piece[1] + " | Dirty Money";
   chrome("collection", cat[0]);
   const pics = [[`img/${piece[3]}.webp`, piece[1]]];
-  if (ts) pics.push([`img/ts/${ts.s}-b.jpg`, "The blank garment worn by a model"], [`img/ts/${ts.s}-a.jpg`, "The blank garment"]);
+  const own = EXTRA[piece[4]];
+  if (own) own.views.forEach(v => pics.push([`img/${v[0]}.webp`, v[1]]));
+  if (own && typeof DM_SIZES !== "undefined") DM_SIZES[own.k] = own.chart;
+  if (ts && ts.s) pics.push([`img/ts/${ts.s}-b.jpg`, "The blank garment worn by a model"], [`img/ts/${ts.s}-a.jpg`, "The blank garment"]);
   $("item").innerHTML = gallery(pics) + `<div class="info">
     <p class="crumb up"><a href="collection.html">Drop Collections</a> / <a href="${catUrl(cat[0])}">${cat[1]}</a></p>
     <h1>${esc(piece[1])}</h1>
@@ -67,7 +70,7 @@ if (piece) {
       ${fold("The piece", `<p>Our own design, printed on the garment when you order.</p>` + facts([["Garment", ts && ts.n], ["Weight", ts && ts.gsm && ts.gsm + " gsm"], ["Fabric", ts && ts.fb], ["Fit", ts && ts.g]]), true)}
       ${ts ? sizeChart(ts.k) : ""}
       ${fold("Delivery", `<p>We ship in the USA only for now.${ts && ts.d ? " Estimated " + days(ts.d) + " from your order." : ""}</p>`)}
-      ${fold("Draft notice", "<p>This is a demo design with a sample picture and a sample price. Checkout is a test and takes no payment.</p>")}
+      ${fold("Draft notice", own ? "<p>The pictures are edited mock-ups. Checkout is a test and takes no payment.</p>" : "<p>This is a demo design with a sample picture and a sample price. Checkout is a test and takes no payment.</p>")}
     </div></div>`;
   let size = "", qty = 1;
   $("sizes").onclick = e => { const b = e.target.closest("button"); if (!b) return; size = b.textContent; [...$("sizes").children].forEach(x => x.setAttribute("aria-pressed", x === b)); $("size-name").textContent = size; $("note").textContent = ""; };

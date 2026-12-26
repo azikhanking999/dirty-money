@@ -22,19 +22,22 @@ const ITEMS = [
   ["T-Shirts","Keeper Long Sleeve",65,"d-serpent-long","R00281","Washed Black","#1c1b1a"],
   ["Hoodies","Borrowed Time Hoodie",125,"d-hourglass-hood","RW0016","White","#f1efea"],
   ["T-Shirts","Night Moth Tee",55,"d-moth-tee","RT0080","White","#f1efea"],
-  ["T-Shirts","Veiled Crown Tee, White",55,"crown-white","RT0080","White","#f1efea"]
+  ["T-Shirts","Veiled Crown Tee, White",55,"crown-white","RT0080","White","#f1efea"],
+  ["Hoodies","Seraph Hoodie",48,"seraph-back","R00200","Black","#111111"]
 ];
+/* garments listed by hand, outside items.js */
+const EXTRA = {"R00200":{"k":"R00200","n":"Streetwear unisex fleece hoodie","g":"Unisex","gsm":"350","fb":"42% cotton, 53% polyester, 5% other fibres","d":"10-17","sz":["S","M","L","XL","2XL"],"chart":{"s":["S","M","L","XL","2XL"],"r":[["Length",["26.8","27.6","28.4","29.1","29.9"],["68","70","72","74","76"]],["Shoulder",["22.4","23.2","24","24.8","25.6"],["57","59","61","63","65"]],["Chest",["22.8","23.6","24.4","25.2","26"],["58","60","62","64","66"]],["Sleeve length",["21.6","22.1","22.4","22.8","23.2"],["55","56","57","58","59"]]]},"views":[["seraph-front","Front view with the crest"]]}};
 /* prices.js holds the price worked out from the real costs; the numbers above are only a fallback */
 if (typeof DM_PRICE !== "undefined") ITEMS.forEach(i => { if (DM_PRICE[i[4]]) i[2] = DM_PRICE[i[4]]; });
 /* when prices.js limits the range, pieces on garments outside it, and empty categories, drop out (never shown to shoppers) */
 const US_ONLY = typeof DM_ONLY !== "undefined" && !!DM_ONLY;
 if (US_ONLY) {
-  for (let n = ITEMS.length - 1; n >= 0; n--) if (!DM_ONLY.codes.includes(ITEMS[n][4])) ITEMS.splice(n, 1);
+  for (let n = ITEMS.length - 1; n >= 0; n--) if (!DM_ONLY.codes.includes(ITEMS[n][4]) && !EXTRA[ITEMS[n][4]]) ITEMS.splice(n, 1);
   for (let n = CATS.length - 1; n >= 0; n--) if (!ITEMS.some(i => i[0] === CATS[n][1])) CATS.splice(n, 1);
 }
 const EMAIL = "hello@yourdomain.com";
 /* our design families: a piece belongs to the one its name starts with */
-const DESIGNS = ["Veiled Crown", "Keeper", "Night Moth", "Offering", "Borrowed Time"];
+const DESIGNS = ["Seraph", "Veiled Crown", "Keeper", "Night Moth", "Offering", "Borrowed Time"];
 /* fabric weight bands: [key, name, from gsm, to gsm, what it is like] */
 const WEIGHTS = [["light", "Light", 0, 259, "Thin and cool. Good in the heat or under a jacket."], ["mid", "Midweight", 260, 329, "A heavy tee or a light fleece. Works most of the year."], ["heavy", "Heavyweight", 330, 999, "Thick fleece and the heaviest tees. Hangs boxy and keeps its shape."]];
 const SECTIONS = [["collection","Drop Collections"],["custom","Custom Studio"]];
@@ -63,7 +66,7 @@ function customCat(i){
   return "t-shirts";
 }
 const gsmTag = g => g ? `<span class="gsm"><b>${g}</b> gsm</span>` : "";
-const gsmOf = code => { const t = typeof TS_ITEMS === "undefined" ? null : TS_ITEMS.find(x => x.k === code); return t ? t.gsm : ""; };
+const gsmOf = code => { const t = typeof TS_ITEMS === "undefined" ? null : TS_ITEMS.find(x => x.k === code); return t ? t.gsm : EXTRA[code] ? EXTRA[code].gsm : ""; };
 const itemUrl = i => "item.html?s=" + encodeURIComponent(i.s);
 const priceText = i => i.p ? "From $" + i.p : "Quote on request";
 /* item picture, with the model picture wiping in when the pointer is over the card */
